@@ -1,0 +1,2989 @@
+{
+ "ok": true,
+ "query": {
+  "drug": {
+   "id": "drugbank.DB01394",
+   "name": "Colchicine",
+   "type": "drug",
+   "type_label": "Drug",
+   "resolution": {
+    "input": "drugbank.DB01394",
+    "id": "drugbank.DB01394",
+    "method": "exact",
+    "expected_type": "drug",
+    "candidates": [],
+    "note": ""
+   },
+   "kg_found": true,
+   "kg_description": "Colchicine is a medication used to prevent and treat gout, to treat familial Mediterranean fever and Behçet's disease, and to reduce the risk of myocardial infarction. The American College of Rheumatology recommends colchicine, nonsteroidal anti-inflammatory drugs (NSAIDs) or steroids in the treatment of gout. Other uses for colchicine include the management of pericarditis.",
+   "kg_description_source": "DrugBank (via NeDRex)",
+   "symbol": "",
+   "gene_full_name": "",
+   "synonyms": [],
+   "xrefs": [
+    "drugbank.DB01394",
+    "drug_central.726",
+    "pubchem.6167"
+   ],
+   "degree": 240,
+   "external": null,
+   "external_checked": true,
+   "is_generic": false,
+   "hub_threshold": null,
+   "search_terms": [
+    "Colchicine"
+   ],
+   "literature": null
+  },
+  "disease": {
+   "id": "mondo.0005311",
+   "name": "atherosclerosis",
+   "type": "disorder",
+   "type_label": "Disease",
+   "resolution": {
+    "input": "mondo.0005311",
+    "id": "mondo.0005311",
+    "method": "exact",
+    "expected_type": "disorder",
+    "candidates": [],
+    "note": ""
+   },
+   "kg_found": true,
+   "kg_description": "A disease characterized by the build-up of fatty material and calcium deposition in the arterial wall resulting in partial or complete occlusion of the arterial lumen.",
+   "kg_description_source": "MONDO (via NeDRex)",
+   "symbol": "",
+   "gene_full_name": "",
+   "synonyms": [
+    "atherosclerosis of artery"
+   ],
+   "xrefs": [
+    "medgen.13948",
+    "mesh.D050197",
+    "snomedct.441574008",
+    "umls.C0004153",
+    "doid.1936",
+    "ncit.C35768",
+    "mondo.0005311"
+   ],
+   "degree": 5598,
+   "external": {
+    "source": "EBI OLS (MONDO)",
+    "name": "atherosclerosis",
+    "gene": "",
+    "text": "A disease characterized by the build-up of fatty material and calcium deposition in the arterial wall resulting in partial or complete occlusion of the arterial lumen.",
+    "url": "https://www.ebi.ac.uk/ols4/ontologies/mondo/classes?obo_id=MONDO:0005311",
+    "last_updated": "",
+    "retrieved": "2026-12-17",
+    "found_by": "identifier"
+   },
+   "external_checked": true,
+   "is_generic": false,
+   "hub_threshold": null,
+   "search_terms": [
+    "atherosclerosis",
+    "atherosclerosis of artery"
+   ],
+   "literature": null
+  },
+  "kg_direct_relations": [],
+  "kg_direct_checked": true,
+  "known_indication": false,
+  "known_contraindication": false,
+  "association_status": "none_recorded",
+  "pair_literature": {
+   "query": "(\"Colchicine\"[tiab]) AND (\"atherosclerosis\"[tiab] OR \"atherosclerosis of artery\"[tiab])",
+   "kind": "pair",
+   "priority": 1,
+   "retrieved": "2026-12-17",
+   "max_date": "2026/12/01",
+   "total_hits": 336,
+   "pmids": [
+    "37471501",
+    "34965168",
+    "38909884",
+    "31733140",
+    "38242225"
+   ],
+   "category": "direct",
+   "supporting_pmids": [
+    "34965168",
+    "38909884",
+    "31733140",
+    "38242225"
+   ],
+   "contradicting_pmids": [],
+   "sentence_level_pmids": [],
+   "status": "ok"
+  },
+  "safety_literature": {
+   "query": "(\"Colchicine\"[tiab]) AND (adverse[tiab] OR toxicity[tiab] OR toxic*[tiab] OR contraindicat*[tiab] OR \"side effect\"[tiab] OR \"side effects\"[tiab] OR \"drug-related side effects and adverse reactions\"[mh])",
+   "kind": "safety",
+   "priority": 2,
+   "retrieved": "2026-12-17",
+   "max_date": "2026/12/01",
+   "total_hits": 2729,
+   "pmids": [
+    "30224079",
+    "29359661",
+    "31794468",
+    "20586571",
+    "2070426"
+   ],
+   "category": "general_context",
+   "supporting_pmids": [],
+   "contradicting_pmids": [],
+   "sentence_level_pmids": [],
+   "status": "ok"
+  }
+ },
+ "paths": [
+  {
+   "rank": 1,
+   "generator_rank": 1,
+   "kind": "primary",
+   "nodes": [
+    "drugbank.DB01394",
+    "uniprot.P07437",
+    "uniprot.Q9H4B7",
+    "go.0070527",
+    "mondo.0005311"
+   ],
+   "input_nodes": [
+    "drugbank.DB01394",
+    "uniprot.P07437",
+    "uniprot.Q9H4B7",
+    "go.0070527",
+    "mondo.0005311"
+   ],
+   "edges": [
+    {
+     "index": 1,
+     "from": "drugbank.DB01394",
+     "to": "uniprot.P07437",
+     "relation_given": "DrugHasTarget",
+     "direction_given": 1,
+     "model": {
+      "score": 0.981,
+      "mean_cost": 0.0141,
+      "certainty": 0.981
+     },
+     "relation": "DrugHasTarget",
+     "relation_origin": "generator",
+     "source": "drugbank.DB01394",
+     "target": "uniprot.P07437",
+     "direction": 1,
+     "direction_origin": "generator",
+     "kg": {
+      "status": "same_direction",
+      "canonical": "drug_has_target",
+      "stored": [
+       {
+        "relation": "drug_has_target",
+        "source": "drugbank.DB01394",
+        "target": "uniprot.P07437",
+        "properties": {}
+       }
+      ],
+      "other_relations": [],
+      "inferred_from": [],
+      "text": "recorded in the reference knowledge graph",
+      "safety_in_graph": []
+     },
+     "phrase": "acts on",
+     "source_name": "Colchicine",
+     "target_name": "TUBB",
+     "semantics": {
+      "name": "DrugHasTarget",
+      "category": "mechanistic_interaction",
+      "phrase": "acts on",
+      "mechanistic": true,
+      "note": "The data do not say whether the drug blocks or activates this target.",
+      "category_label": "Mechanistic interaction",
+      "is_safety": false,
+      "is_weak": false
+     },
+     "in_knowledge_graph": true,
+     "literature": null,
+     "literature_status": "not_searched:generic",
+     "support_sources": [
+      "curated_database"
+     ],
+     "support_strength": null,
+     "status": "supported",
+     "status_label": "Supported"
+    },
+    {
+     "index": 2,
+     "from": "uniprot.P07437",
+     "to": "uniprot.Q9H4B7",
+     "relation_given": "ProteinInteractsWithProtein",
+     "direction_given": 1,
+     "model": {
+      "score": 0.4517,
+      "mean_cost": 5.5078,
+      "certainty": 0.4517
+     },
+     "relation": "ProteinInteractsWithProtein",
+     "relation_origin": "generator",
+     "source": "uniprot.P07437",
+     "target": "uniprot.Q9H4B7",
+     "direction": 1,
+     "direction_origin": "generator",
+     "kg": {
+      "status": "same_direction",
+      "canonical": "protein_interacts_with_protein",
+      "stored": [
+       {
+        "relation": "protein_interacts_with_protein",
+        "source": "uniprot.P07437",
+        "target": "uniprot.Q9H4B7",
+        "properties": {
+         "developmentStages": [
+          "2 cell embryo"
+         ],
+         "evidenceTypes": [
+          "exp",
+          "pred"
+         ],
+         "hippie_methods_score": 10.0,
+         "methods": [
+          "Affinity Capture-MS",
+          "affinity chromatography technology",
+          "anti tag coimmunoprecipitation"
+         ],
+         "subcellularLocations": [
+          "Cytoplasm",
+          "Cytoskeleton",
+          "Extracellular space"
+         ],
+         "tissues": [
+          "Bone",
+          "Dorsal root ganglia",
+          "Pituitary gland",
+          "Testes",
+          "Adipose tissue",
+          "Spleen",
+          "Bone marrow"
+         ]
+        }
+       }
+      ],
+      "other_relations": [],
+      "inferred_from": [],
+      "text": "recorded in the reference knowledge graph",
+      "safety_in_graph": []
+     },
+     "phrase": "interacts with",
+     "source_name": "TUBB",
+     "target_name": "TUBB1",
+     "semantics": {
+      "name": "ProteinInteractsWithProtein",
+      "category": "mechanistic_interaction",
+      "phrase": "interacts with",
+      "mechanistic": true,
+      "note": "The two proteins interact, but it is not known which one influences the other.",
+      "category_label": "Mechanistic interaction",
+      "is_safety": false,
+      "is_weak": false
+     },
+     "in_knowledge_graph": true,
+     "literature": null,
+     "literature_status": "not_searched:generic",
+     "support_sources": [
+      "curated_database"
+     ],
+     "support_strength": null,
+     "status": "supported",
+     "status_label": "Supported"
+    },
+    {
+     "index": 3,
+     "from": "uniprot.Q9H4B7",
+     "to": "go.0070527",
+     "relation_given": "ProteinHasGOAnnotation",
+     "direction_given": 1,
+     "model": {
+      "score": 0.9959,
+      "mean_cost": 0.002,
+      "certainty": 0.9959
+     },
+     "relation": "ProteinHasGOAnnotation",
+     "relation_origin": "generator",
+     "source": "uniprot.Q9H4B7",
+     "target": "go.0070527",
+     "direction": 1,
+     "direction_origin": "generator",
+     "kg": {
+      "status": "same_direction",
+      "canonical": "protein_has_go_annotation",
+      "stored": [
+       {
+        "relation": "protein_has_go_annotation",
+        "source": "uniprot.Q9H4B7",
+        "target": "go.0070527",
+        "properties": {
+         "qualifiers": [
+          "involved_in"
+         ]
+        }
+       }
+      ],
+      "other_relations": [],
+      "inferred_from": [],
+      "text": "recorded in the reference knowledge graph",
+      "safety_in_graph": []
+     },
+     "phrase": "takes part in",
+     "source_name": "TUBB1",
+     "target_name": "platelet aggregation",
+     "semantics": {
+      "name": "ProteinHasGOAnnotation",
+      "category": "functional_annotation",
+      "phrase": "takes part in",
+      "mechanistic": true,
+      "note": "A biological role of the protein; broad roles say little about a specific mechanism.",
+      "category_label": "Functional annotation",
+      "is_safety": false,
+      "is_weak": false
+     },
+     "in_knowledge_graph": true,
+     "literature": {
+      "query": "(\"platelet aggregation\"[tiab] OR \"blood platelet aggregation\"[tiab]) AND (\"TUBB1\"[tiab] OR \"Tubulin beta-1 chain\"[tiab])",
+      "kind": "segment",
+      "priority": 3,
+      "retrieved": "2026-12-17",
+      "max_date": "2026/12/01",
+      "total_hits": 5,
+      "pmids": [
+       "31565851",
+       "33400601",
+       "38860162",
+       "27291889",
+       "19388931"
+      ],
+      "category": "route_specific",
+      "supporting_pmids": [
+       "31565851",
+       "33400601",
+       "38860162",
+       "27291889",
+       "19388931"
+      ],
+      "contradicting_pmids": [],
+      "sentence_level_pmids": [
+       "27291889"
+      ],
+      "status": "ok"
+     },
+     "literature_status": "found",
+     "support_sources": [
+      "literature",
+      "curated_database"
+     ],
+     "support_strength": "sentence",
+     "status": "supported",
+     "status_label": "Supported"
+    },
+    {
+     "index": 4,
+     "from": "go.0070527",
+     "to": "mondo.0005311",
+     "relation_given": "IsRelatedTo",
+     "direction_given": 1,
+     "model": {
+      "score": 0.9998,
+      "mean_cost": 0.0001,
+      "certainty": 0.9998
+     },
+     "relation": "IsRelatedTo",
+     "relation_origin": "generator",
+     "source": "go.0070527",
+     "target": "mondo.0005311",
+     "direction": 1,
+     "direction_origin": "generator",
+     "kg": {
+      "status": "absent",
+      "canonical": null,
+      "stored": [],
+      "other_relations": [],
+      "inferred_from": [],
+      "text": "not recorded in the reference knowledge graph (no relation between the two entities)",
+      "safety_in_graph": []
+     },
+     "phrase": "is linked to",
+     "source_name": "platelet aggregation",
+     "target_name": "atherosclerosis",
+     "semantics": {
+      "name": "IsRelatedTo",
+      "category": "non_specific",
+      "phrase": "is linked to",
+      "mechanistic": false,
+      "note": "A general link added when the model was built; it is not a curated biological relationship.",
+      "category_label": "Non-specific",
+      "is_safety": false,
+      "is_weak": true
+     },
+     "in_knowledge_graph": false,
+     "literature": {
+      "query": "(\"platelet aggregation\"[tiab] OR \"blood platelet aggregation\"[tiab]) AND (\"atherosclerosis\"[tiab] OR \"atherosclerosis of artery\"[tiab])",
+      "kind": "segment",
+      "priority": 3,
+      "retrieved": "2026-12-17",
+      "max_date": "2026/12/01",
+      "total_hits": 1399,
+      "pmids": [
+       "30142970",
+       "29119920",
+       "19942084",
+       "36012202",
+       "38304233"
+      ],
+      "category": "route_specific",
+      "supporting_pmids": [
+       "30142970",
+       "29119920",
+       "19942084",
+       "36012202"
+      ],
+      "contradicting_pmids": [],
+      "sentence_level_pmids": [
+       "30142970",
+       "29119920",
+       "36012202"
+      ],
+      "status": "ok"
+     },
+     "literature_status": "found",
+     "support_sources": [
+      "literature"
+     ],
+     "support_strength": "sentence",
+     "status": "weak",
+     "status_label": "Weak"
+    }
+   ],
+   "hops": 4,
+   "reversed": false,
+   "has_cycle": false,
+   "model": {
+    "score": 0.815,
+    "score_label": "certainty",
+    "search_method": "mean_cost_dijkstra",
+    "total_cost": 5.524,
+    "path_certainty": 0.815,
+    "min_edge_certainty": 0.4517
+   },
+   "resolution": [
+    "exact",
+    "exact",
+    "exact",
+    "exact",
+    "exact"
+   ],
+   "names": [
+    "Colchicine",
+    "TUBB",
+    "TUBB1",
+    "platelet aggregation",
+    "atherosclerosis"
+   ],
+   "segments_with_support": 2,
+   "segments_searched": 2,
+   "evidence": {
+    "steps_supported": 3,
+    "steps_weak": 1,
+    "steps_with_literature": 2,
+    "steps_with_sentence_literature": 2,
+    "steps_with_description_support": 0,
+    "steps_definitional": 0,
+    "steps_curated_database": 3,
+    "steps_in_kg": 3,
+    "steps_inferred_relation": 0,
+    "mechanistic_steps": 3,
+    "safety_warnings": 0,
+    "gaps": 3,
+    "intermediate_nodes": 3,
+    "unresolved_nodes": 0,
+    "nodes_with_literature": 2,
+    "shares": {
+     "supported": 0.75,
+     "in_kg": 0.75,
+     "mechanistic": 0.75,
+     "gaps": 0.75,
+     "nodes_with_literature": 0.667
+    }
+   },
+   "limitations": [
+    "It is not known whether the drug increases or decreases the activity of TUBB.",
+    "“platelet aggregation is linked to atherosclerosis” is a loose, general link, not a specific biological mechanism.",
+    "TUBB is a very general concept linked to many things (degree 3033 above the 99% of protein nodes (1026)), so it says little about a specific mechanism."
+   ],
+   "gaps": [
+    "The literature was not searched for “Colchicine acts on TUBB” because one of its entities is too general.",
+    "The literature was not searched for “TUBB interacts with TUBB1” because one of its entities is too general.",
+    "Step 4 (“platelet aggregation is linked to atherosclerosis”) has no relation at all in the reference knowledge graph."
+   ],
+   "safety_warnings": [],
+   "evidence_rank": 1
+  },
+  {
+   "rank": 2,
+   "generator_rank": 2,
+   "kind": "alternative",
+   "nodes": [
+    "drugbank.DB01394",
+    "uniprot.P68371",
+    "uniprot.Q9H4B7",
+    "go.0070527",
+    "mondo.0005311"
+   ],
+   "input_nodes": [
+    "drugbank.DB01394",
+    "uniprot.P68371",
+    "uniprot.Q9H4B7",
+    "go.0070527",
+    "mondo.0005311"
+   ],
+   "edges": [
+    {
+     "index": 1,
+     "from": "drugbank.DB01394",
+     "to": "uniprot.P68371",
+     "relation_given": "DrugHasTarget",
+     "direction_given": 1,
+     "model": {
+      "score": 0.9581,
+      "mean_cost": 0.0255,
+      "certainty": 0.9581
+     },
+     "relation": "DrugHasTarget",
+     "relation_origin": "generator",
+     "source": "drugbank.DB01394",
+     "target": "uniprot.P68371",
+     "direction": 1,
+     "direction_origin": "generator",
+     "kg": {
+      "status": "same_direction",
+      "canonical": "drug_has_target",
+      "stored": [
+       {
+        "relation": "drug_has_target",
+        "source": "drugbank.DB01394",
+        "target": "uniprot.P68371",
+        "properties": {}
+       }
+      ],
+      "other_relations": [],
+      "inferred_from": [],
+      "text": "recorded in the reference knowledge graph",
+      "safety_in_graph": []
+     },
+     "phrase": "acts on",
+     "source_name": "Colchicine",
+     "target_name": "TUBB4B",
+     "semantics": {
+      "name": "DrugHasTarget",
+      "category": "mechanistic_interaction",
+      "phrase": "acts on",
+      "mechanistic": true,
+      "note": "The data do not say whether the drug blocks or activates this target.",
+      "category_label": "Mechanistic interaction",
+      "is_safety": false,
+      "is_weak": false
+     },
+     "in_knowledge_graph": true,
+     "literature": null,
+     "literature_status": "not_searched:generic",
+     "support_sources": [
+      "curated_database"
+     ],
+     "support_strength": null,
+     "status": "supported",
+     "status_label": "Supported"
+    },
+    {
+     "index": 2,
+     "from": "uniprot.P68371",
+     "to": "uniprot.Q9H4B7",
+     "relation_given": "ProteinInteractsWithProtein",
+     "direction_given": 1,
+     "model": {
+      "score": 0.445,
+      "mean_cost": 5.7153,
+      "certainty": 0.445
+     },
+     "relation": "ProteinInteractsWithProtein",
+     "relation_origin": "generator",
+     "source": "uniprot.P68371",
+     "target": "uniprot.Q9H4B7",
+     "direction": 1,
+     "direction_origin": "generator",
+     "kg": {
+      "status": "same_direction",
+      "canonical": "protein_interacts_with_protein",
+      "stored": [
+       {
+        "relation": "protein_interacts_with_protein",
+        "source": "uniprot.P68371",
+        "target": "uniprot.Q9H4B7",
+        "properties": {
+         "developmentStages": [
+          "2 cell embryo"
+         ],
+         "evidenceTypes": [
+          "exp",
+          "pred"
+         ],
+         "hippie_methods_score": 10.0,
+         "methods": [
+          "Affinity Capture-MS",
+          "affinity chromatography technology",
+          "anti tag coimmunoprecipitation"
+         ],
+         "subcellularLocations": [
+          "Cytoplasm",
+          "Cytoskeleton",
+          "Extracellular space"
+         ],
+         "tissues": [
+          "Bone",
+          "Dorsal root ganglia",
+          "Pituitary gland",
+          "Testes",
+          "Adipose tissue",
+          "Spleen",
+          "Bone marrow"
+         ]
+        }
+       }
+      ],
+      "other_relations": [],
+      "inferred_from": [],
+      "text": "recorded in the reference knowledge graph",
+      "safety_in_graph": []
+     },
+     "phrase": "interacts with",
+     "source_name": "TUBB4B",
+     "target_name": "TUBB1",
+     "semantics": {
+      "name": "ProteinInteractsWithProtein",
+      "category": "mechanistic_interaction",
+      "phrase": "interacts with",
+      "mechanistic": true,
+      "note": "The two proteins interact, but it is not known which one influences the other.",
+      "category_label": "Mechanistic interaction",
+      "is_safety": false,
+      "is_weak": false
+     },
+     "in_knowledge_graph": true,
+     "literature": null,
+     "literature_status": "not_searched:generic",
+     "support_sources": [
+      "curated_database"
+     ],
+     "support_strength": null,
+     "status": "supported",
+     "status_label": "Supported"
+    },
+    {
+     "index": 3,
+     "from": "uniprot.Q9H4B7",
+     "to": "go.0070527",
+     "relation_given": "ProteinHasGOAnnotation",
+     "direction_given": 1,
+     "model": {
+      "score": 0.9959,
+      "mean_cost": 0.002,
+      "certainty": 0.9959
+     },
+     "relation": "ProteinHasGOAnnotation",
+     "relation_origin": "generator",
+     "source": "uniprot.Q9H4B7",
+     "target": "go.0070527",
+     "direction": 1,
+     "direction_origin": "generator",
+     "kg": {
+      "status": "same_direction",
+      "canonical": "protein_has_go_annotation",
+      "stored": [
+       {
+        "relation": "protein_has_go_annotation",
+        "source": "uniprot.Q9H4B7",
+        "target": "go.0070527",
+        "properties": {
+         "qualifiers": [
+          "involved_in"
+         ]
+        }
+       }
+      ],
+      "other_relations": [],
+      "inferred_from": [],
+      "text": "recorded in the reference knowledge graph",
+      "safety_in_graph": []
+     },
+     "phrase": "takes part in",
+     "source_name": "TUBB1",
+     "target_name": "platelet aggregation",
+     "semantics": {
+      "name": "ProteinHasGOAnnotation",
+      "category": "functional_annotation",
+      "phrase": "takes part in",
+      "mechanistic": true,
+      "note": "A biological role of the protein; broad roles say little about a specific mechanism.",
+      "category_label": "Functional annotation",
+      "is_safety": false,
+      "is_weak": false
+     },
+     "in_knowledge_graph": true,
+     "literature": {
+      "query": "(\"platelet aggregation\"[tiab] OR \"blood platelet aggregation\"[tiab]) AND (\"TUBB1\"[tiab] OR \"Tubulin beta-1 chain\"[tiab])",
+      "kind": "segment",
+      "priority": 3,
+      "retrieved": "2026-12-17",
+      "max_date": "2026/12/01",
+      "total_hits": 5,
+      "pmids": [
+       "31565851",
+       "33400601",
+       "38860162",
+       "27291889",
+       "19388931"
+      ],
+      "category": "route_specific",
+      "supporting_pmids": [
+       "31565851",
+       "33400601",
+       "38860162",
+       "27291889",
+       "19388931"
+      ],
+      "contradicting_pmids": [],
+      "sentence_level_pmids": [
+       "27291889"
+      ],
+      "status": "ok"
+     },
+     "literature_status": "found",
+     "support_sources": [
+      "literature",
+      "curated_database"
+     ],
+     "support_strength": "sentence",
+     "status": "supported",
+     "status_label": "Supported"
+    },
+    {
+     "index": 4,
+     "from": "go.0070527",
+     "to": "mondo.0005311",
+     "relation_given": "IsRelatedTo",
+     "direction_given": 1,
+     "model": {
+      "score": 0.9998,
+      "mean_cost": 0.0001,
+      "certainty": 0.9998
+     },
+     "relation": "IsRelatedTo",
+     "relation_origin": "generator",
+     "source": "go.0070527",
+     "target": "mondo.0005311",
+     "direction": 1,
+     "direction_origin": "generator",
+     "kg": {
+      "status": "absent",
+      "canonical": null,
+      "stored": [],
+      "other_relations": [],
+      "inferred_from": [],
+      "text": "not recorded in the reference knowledge graph (no relation between the two entities)",
+      "safety_in_graph": []
+     },
+     "phrase": "is linked to",
+     "source_name": "platelet aggregation",
+     "target_name": "atherosclerosis",
+     "semantics": {
+      "name": "IsRelatedTo",
+      "category": "non_specific",
+      "phrase": "is linked to",
+      "mechanistic": false,
+      "note": "A general link added when the model was built; it is not a curated biological relationship.",
+      "category_label": "Non-specific",
+      "is_safety": false,
+      "is_weak": true
+     },
+     "in_knowledge_graph": false,
+     "literature": {
+      "query": "(\"platelet aggregation\"[tiab] OR \"blood platelet aggregation\"[tiab]) AND (\"atherosclerosis\"[tiab] OR \"atherosclerosis of artery\"[tiab])",
+      "kind": "segment",
+      "priority": 3,
+      "retrieved": "2026-12-17",
+      "max_date": "2026/12/01",
+      "total_hits": 1399,
+      "pmids": [
+       "30142970",
+       "29119920",
+       "19942084",
+       "36012202",
+       "38304233"
+      ],
+      "category": "route_specific",
+      "supporting_pmids": [
+       "30142970",
+       "29119920",
+       "19942084",
+       "36012202"
+      ],
+      "contradicting_pmids": [],
+      "sentence_level_pmids": [
+       "30142970",
+       "29119920",
+       "36012202"
+      ],
+      "status": "ok"
+     },
+     "literature_status": "found",
+     "support_sources": [
+      "literature"
+     ],
+     "support_strength": "sentence",
+     "status": "weak",
+     "status_label": "Weak"
+    }
+   ],
+   "hops": 4,
+   "reversed": false,
+   "has_cycle": false,
+   "model": {
+    "score": 0.8072,
+    "score_label": "certainty",
+    "search_method": "edge_blocking",
+    "total_cost": 5.743,
+    "path_certainty": 0.8072,
+    "min_edge_certainty": 0.445
+   },
+   "resolution": [
+    "exact",
+    "exact",
+    "exact",
+    "exact",
+    "exact"
+   ],
+   "names": [
+    "Colchicine",
+    "TUBB4B",
+    "TUBB1",
+    "platelet aggregation",
+    "atherosclerosis"
+   ],
+   "segments_with_support": 2,
+   "segments_searched": 2,
+   "evidence": {
+    "steps_supported": 3,
+    "steps_weak": 1,
+    "steps_with_literature": 2,
+    "steps_with_sentence_literature": 2,
+    "steps_with_description_support": 0,
+    "steps_definitional": 0,
+    "steps_curated_database": 3,
+    "steps_in_kg": 3,
+    "steps_inferred_relation": 0,
+    "mechanistic_steps": 3,
+    "safety_warnings": 0,
+    "gaps": 3,
+    "intermediate_nodes": 3,
+    "unresolved_nodes": 0,
+    "nodes_with_literature": 2,
+    "shares": {
+     "supported": 0.75,
+     "in_kg": 0.75,
+     "mechanistic": 0.75,
+     "gaps": 0.75,
+     "nodes_with_literature": 0.667
+    }
+   },
+   "limitations": [
+    "It is not known whether the drug increases or decreases the activity of TUBB4B.",
+    "“platelet aggregation is linked to atherosclerosis” is a loose, general link, not a specific biological mechanism.",
+    "TUBB4B is a very general concept linked to many things (degree 2077 above the 99% of protein nodes (1026)), so it says little about a specific mechanism."
+   ],
+   "gaps": [
+    "The literature was not searched for “Colchicine acts on TUBB4B” because one of its entities is too general.",
+    "The literature was not searched for “TUBB4B interacts with TUBB1” because one of its entities is too general.",
+    "Step 4 (“platelet aggregation is linked to atherosclerosis”) has no relation at all in the reference knowledge graph."
+   ],
+   "safety_warnings": [],
+   "evidence_rank": 2
+  },
+  {
+   "rank": 3,
+   "generator_rank": 3,
+   "kind": "alternative",
+   "nodes": [
+    "drugbank.DB01394",
+    "uniprot.P07437",
+    "uniprot.P37231",
+    "go.0055088",
+    "mondo.0005311"
+   ],
+   "input_nodes": [
+    "drugbank.DB01394",
+    "uniprot.P07437",
+    "uniprot.P37231",
+    "go.0055088",
+    "mondo.0005311"
+   ],
+   "edges": [
+    {
+     "index": 1,
+     "from": "drugbank.DB01394",
+     "to": "uniprot.P07437",
+     "relation_given": "DrugHasTarget",
+     "direction_given": 1,
+     "model": {
+      "score": 0.981,
+      "mean_cost": 0.0141,
+      "certainty": 0.981
+     },
+     "relation": "DrugHasTarget",
+     "relation_origin": "generator",
+     "source": "drugbank.DB01394",
+     "target": "uniprot.P07437",
+     "direction": 1,
+     "direction_origin": "generator",
+     "kg": {
+      "status": "same_direction",
+      "canonical": "drug_has_target",
+      "stored": [
+       {
+        "relation": "drug_has_target",
+        "source": "drugbank.DB01394",
+        "target": "uniprot.P07437",
+        "properties": {}
+       }
+      ],
+      "other_relations": [],
+      "inferred_from": [],
+      "text": "recorded in the reference knowledge graph",
+      "safety_in_graph": []
+     },
+     "phrase": "acts on",
+     "source_name": "Colchicine",
+     "target_name": "TUBB",
+     "semantics": {
+      "name": "DrugHasTarget",
+      "category": "mechanistic_interaction",
+      "phrase": "acts on",
+      "mechanistic": true,
+      "note": "The data do not say whether the drug blocks or activates this target.",
+      "category_label": "Mechanistic interaction",
+      "is_safety": false,
+      "is_weak": false
+     },
+     "in_knowledge_graph": true,
+     "literature": null,
+     "literature_status": "not_searched:generic",
+     "support_sources": [
+      "curated_database"
+     ],
+     "support_strength": null,
+     "status": "supported",
+     "status_label": "Supported"
+    },
+    {
+     "index": 2,
+     "from": "uniprot.P07437",
+     "to": "uniprot.P37231",
+     "relation_given": "ProteinInteractsWithProtein",
+     "direction_given": 1,
+     "model": {
+      "score": 0.4355,
+      "mean_cost": 5.9779,
+      "certainty": 0.4355
+     },
+     "relation": "ProteinInteractsWithProtein",
+     "relation_origin": "generator",
+     "source": "uniprot.P07437",
+     "target": "uniprot.P37231",
+     "direction": 1,
+     "direction_origin": "generator",
+     "kg": {
+      "status": "same_direction",
+      "canonical": "protein_interacts_with_protein",
+      "stored": [
+       {
+        "relation": "protein_interacts_with_protein",
+        "source": "uniprot.P07437",
+        "target": "uniprot.P37231",
+        "properties": {
+         "developmentStages": [
+          "Blastocyst"
+         ],
+         "evidenceTypes": [
+          "exp"
+         ],
+         "hippie_methods_score": 5.0,
+         "jointTissues": [
+          "Synovial macrophages"
+         ],
+         "methods": [
+          "display technology"
+         ],
+         "subcellularLocations": [
+          "Cytoplasm",
+          "Nucleus"
+         ],
+         "tissues": [
+          "Lung",
+          "Stomach",
+          "Adipose tissue",
+          "Ovary",
+          "Mammary gland",
+          "Placenta"
+         ]
+        }
+       }
+      ],
+      "other_relations": [],
+      "inferred_from": [],
+      "text": "recorded in the reference knowledge graph",
+      "safety_in_graph": []
+     },
+     "phrase": "interacts with",
+     "source_name": "TUBB",
+     "target_name": "PPARG",
+     "semantics": {
+      "name": "ProteinInteractsWithProtein",
+      "category": "mechanistic_interaction",
+      "phrase": "interacts with",
+      "mechanistic": true,
+      "note": "The two proteins interact, but it is not known which one influences the other.",
+      "category_label": "Mechanistic interaction",
+      "is_safety": false,
+      "is_weak": false
+     },
+     "in_knowledge_graph": true,
+     "literature": null,
+     "literature_status": "not_searched:generic",
+     "support_sources": [
+      "curated_database"
+     ],
+     "support_strength": null,
+     "status": "supported",
+     "status_label": "Supported"
+    },
+    {
+     "index": 3,
+     "from": "uniprot.P37231",
+     "to": "go.0055088",
+     "relation_given": "ProteinHasGOAnnotation",
+     "direction_given": 1,
+     "model": {
+      "score": 0.9949,
+      "mean_cost": 0.0033,
+      "certainty": 0.9949
+     },
+     "relation": "ProteinHasGOAnnotation",
+     "relation_origin": "generator",
+     "source": "uniprot.P37231",
+     "target": "go.0055088",
+     "direction": 1,
+     "direction_origin": "generator",
+     "kg": {
+      "status": "same_direction",
+      "canonical": "protein_has_go_annotation",
+      "stored": [
+       {
+        "relation": "protein_has_go_annotation",
+        "source": "uniprot.P37231",
+        "target": "go.0055088",
+        "properties": {
+         "qualifiers": [
+          "involved_in"
+         ]
+        }
+       }
+      ],
+      "other_relations": [],
+      "inferred_from": [],
+      "text": "recorded in the reference knowledge graph",
+      "safety_in_graph": []
+     },
+     "phrase": "takes part in",
+     "source_name": "PPARG",
+     "target_name": "lipid homeostasis",
+     "semantics": {
+      "name": "ProteinHasGOAnnotation",
+      "category": "functional_annotation",
+      "phrase": "takes part in",
+      "mechanistic": true,
+      "note": "A biological role of the protein; broad roles say little about a specific mechanism.",
+      "category_label": "Functional annotation",
+      "is_safety": false,
+      "is_weak": false
+     },
+     "in_knowledge_graph": true,
+     "literature": null,
+     "literature_status": "not_searched:generic",
+     "support_sources": [
+      "curated_database"
+     ],
+     "support_strength": null,
+     "status": "supported",
+     "status_label": "Supported"
+    },
+    {
+     "index": 4,
+     "from": "go.0055088",
+     "to": "mondo.0005311",
+     "relation_given": "IsRelatedTo",
+     "direction_given": 1,
+     "model": {
+      "score": 0.9999,
+      "mean_cost": 0.0001,
+      "certainty": 0.9999
+     },
+     "relation": "IsRelatedTo",
+     "relation_origin": "generator",
+     "source": "go.0055088",
+     "target": "mondo.0005311",
+     "direction": 1,
+     "direction_origin": "generator",
+     "kg": {
+      "status": "absent",
+      "canonical": null,
+      "stored": [],
+      "other_relations": [],
+      "inferred_from": [],
+      "text": "not recorded in the reference knowledge graph (no relation between the two entities)",
+      "safety_in_graph": []
+     },
+     "phrase": "is linked to",
+     "source_name": "lipid homeostasis",
+     "target_name": "atherosclerosis",
+     "semantics": {
+      "name": "IsRelatedTo",
+      "category": "non_specific",
+      "phrase": "is linked to",
+      "mechanistic": false,
+      "note": "A general link added when the model was built; it is not a curated biological relationship.",
+      "category_label": "Non-specific",
+      "is_safety": false,
+      "is_weak": true
+     },
+     "in_knowledge_graph": false,
+     "literature": {
+      "query": "(\"lipid homeostasis\"[tiab]) AND (\"atherosclerosis\"[tiab] OR \"atherosclerosis of artery\"[tiab])",
+      "kind": "segment",
+      "priority": 4,
+      "retrieved": "2026-12-17",
+      "max_date": "2026/12/01",
+      "total_hits": 460,
+      "pmids": [
+       "36509857",
+       "30379616",
+       "30355249",
+       "34450194",
+       "33590792"
+      ],
+      "category": "route_specific",
+      "supporting_pmids": [
+       "36509857",
+       "30379616",
+       "30355249",
+       "34450194",
+       "33590792"
+      ],
+      "contradicting_pmids": [],
+      "sentence_level_pmids": [],
+      "status": "ok"
+     },
+     "literature_status": "found",
+     "support_sources": [
+      "literature"
+     ],
+     "support_strength": "abstract",
+     "status": "weak",
+     "status_label": "Weak"
+    }
+   ],
+   "hops": 4,
+   "reversed": false,
+   "has_cycle": false,
+   "model": {
+    "score": 0.8074,
+    "score_label": "certainty",
+    "search_method": "edge_blocking",
+    "total_cost": 5.9954,
+    "path_certainty": 0.8074,
+    "min_edge_certainty": 0.4355
+   },
+   "resolution": [
+    "exact",
+    "exact",
+    "exact",
+    "exact",
+    "exact"
+   ],
+   "names": [
+    "Colchicine",
+    "TUBB",
+    "PPARG",
+    "lipid homeostasis",
+    "atherosclerosis"
+   ],
+   "segments_with_support": 1,
+   "segments_searched": 1,
+   "evidence": {
+    "steps_supported": 3,
+    "steps_weak": 1,
+    "steps_with_literature": 1,
+    "steps_with_sentence_literature": 0,
+    "steps_with_description_support": 0,
+    "steps_definitional": 0,
+    "steps_curated_database": 3,
+    "steps_in_kg": 3,
+    "steps_inferred_relation": 0,
+    "mechanistic_steps": 3,
+    "safety_warnings": 0,
+    "gaps": 4,
+    "intermediate_nodes": 3,
+    "unresolved_nodes": 0,
+    "nodes_with_literature": 1,
+    "shares": {
+     "supported": 0.75,
+     "in_kg": 0.75,
+     "mechanistic": 0.75,
+     "gaps": 1.0,
+     "nodes_with_literature": 0.333
+    }
+   },
+   "limitations": [
+    "It is not known whether the drug increases or decreases the activity of TUBB.",
+    "“lipid homeostasis is linked to atherosclerosis” is a loose, general link, not a specific biological mechanism.",
+    "TUBB is a very general concept linked to many things (degree 3033 above the 99% of protein nodes (1026)), so it says little about a specific mechanism.",
+    "PPARG is a very general concept linked to many things (degree 1699 above the 99% of protein nodes (1026)), so it says little about a specific mechanism."
+   ],
+   "gaps": [
+    "The literature was not searched for “Colchicine acts on TUBB” because one of its entities is too general.",
+    "The literature was not searched for “TUBB interacts with PPARG” because one of its entities is too general.",
+    "The literature was not searched for “PPARG takes part in lipid homeostasis” because one of its entities is too general.",
+    "Step 4 (“lipid homeostasis is linked to atherosclerosis”) has no relation at all in the reference knowledge graph."
+   ],
+   "safety_warnings": [],
+   "evidence_rank": 3
+  }
+ ],
+ "nodes": {
+  "drugbank.DB01394": {
+   "id": "drugbank.DB01394",
+   "name": "Colchicine",
+   "type": "drug",
+   "type_label": "Drug",
+   "resolution": {
+    "input": "drugbank.DB01394",
+    "id": "drugbank.DB01394",
+    "method": "exact",
+    "expected_type": "drug",
+    "candidates": [],
+    "note": ""
+   },
+   "kg_found": true,
+   "kg_description": "Colchicine is a medication used to prevent and treat gout, to treat familial Mediterranean fever and Behçet's disease, and to reduce the risk of myocardial infarction. The American College of Rheumatology recommends colchicine, nonsteroidal anti-inflammatory drugs (NSAIDs) or steroids in the treatment of gout. Other uses for colchicine include the management of pericarditis.",
+   "kg_description_source": "DrugBank (via NeDRex)",
+   "symbol": "",
+   "gene_full_name": "",
+   "synonyms": [],
+   "xrefs": [
+    "drugbank.DB01394",
+    "drug_central.726",
+    "pubchem.6167"
+   ],
+   "degree": 240,
+   "external": null,
+   "external_checked": true,
+   "is_generic": false,
+   "hub_threshold": null,
+   "search_terms": [
+    "Colchicine"
+   ],
+   "literature": null
+  },
+  "mondo.0005311": {
+   "id": "mondo.0005311",
+   "name": "atherosclerosis",
+   "type": "disorder",
+   "type_label": "Disease",
+   "resolution": {
+    "input": "mondo.0005311",
+    "id": "mondo.0005311",
+    "method": "exact",
+    "expected_type": "disorder",
+    "candidates": [],
+    "note": ""
+   },
+   "kg_found": true,
+   "kg_description": "A disease characterized by the build-up of fatty material and calcium deposition in the arterial wall resulting in partial or complete occlusion of the arterial lumen.",
+   "kg_description_source": "MONDO (via NeDRex)",
+   "symbol": "",
+   "gene_full_name": "",
+   "synonyms": [
+    "atherosclerosis of artery"
+   ],
+   "xrefs": [
+    "medgen.13948",
+    "mesh.D050197",
+    "snomedct.441574008",
+    "umls.C0004153",
+    "doid.1936",
+    "ncit.C35768",
+    "mondo.0005311"
+   ],
+   "degree": 5598,
+   "external": {
+    "source": "EBI OLS (MONDO)",
+    "name": "atherosclerosis",
+    "gene": "",
+    "text": "A disease characterized by the build-up of fatty material and calcium deposition in the arterial wall resulting in partial or complete occlusion of the arterial lumen.",
+    "url": "https://www.ebi.ac.uk/ols4/ontologies/mondo/classes?obo_id=MONDO:0005311",
+    "last_updated": "",
+    "retrieved": "2026-12-17",
+    "found_by": "identifier"
+   },
+   "external_checked": true,
+   "is_generic": false,
+   "hub_threshold": null,
+   "search_terms": [
+    "atherosclerosis",
+    "atherosclerosis of artery"
+   ],
+   "literature": null
+  },
+  "uniprot.P07437": {
+   "id": "uniprot.P07437",
+   "name": "TUBB",
+   "type": "protein",
+   "type_label": "Protein",
+   "resolution": {
+    "input": "uniprot.P07437",
+    "id": "uniprot.P07437",
+    "method": "exact",
+    "expected_type": null,
+    "candidates": [],
+    "note": ""
+   },
+   "kg_found": true,
+   "kg_description": "Tubulin is the major constituent of microtubules, a cylinder consisting of laterally associated linear protofilaments composed of alpha- and beta-tubulin heterodimers. Microtubules grow by the addition of GTP-tubulin dimers to the microtubule end, where a stabilizing cap forms. Below the cap, tubulin dimers are in GDP-bound state, owing to GTPase activity of alpha-tubulin.",
+   "kg_description_source": "UniProtKB (via NeDRex)",
+   "symbol": "TUBB",
+   "gene_full_name": "",
+   "synonyms": [
+    "Tubulin beta chain",
+    "Tubulin beta-5 chain"
+   ],
+   "xrefs": [
+    "uniprot.P07437",
+    "ensembl.ENSP00000339001.7",
+    "ensembl.ENSP00000373058.4",
+    "ensembl.ENSP00000401317.2",
+    "ensembl.ENSP00000399155.2",
+    "ensembl.ENSP00000400663.2",
+    "ensembl.ENSP00000406811.2",
+    "ensembl.ENSP00000410829.2",
+    "ensembl.ENSP00000410071.2"
+   ],
+   "degree": 3033,
+   "external": {
+    "source": "UniProtKB",
+    "name": "Tubulin beta chain",
+    "gene": "TUBB",
+    "text": "Tubulin is the major constituent of microtubules, a cylinder consisting of laterally associated linear protofilaments composed of alpha- and beta-tubulin heterodimers. Microtubules grow by the addition of GTP-tubulin dimers to the microtubule end, where a stabilizing cap forms. Below the cap, tubulin dimers are in GDP-bound state, owing to GTPase activity of alpha-tubulin",
+    "url": "https://www.uniprot.org/uniprotkb/P07437/entry",
+    "last_updated": "2026-11-04",
+    "retrieved": "2026-12-17",
+    "found_by": "identifier"
+   },
+   "external_checked": true,
+   "hub_threshold": 1026,
+   "is_generic": true,
+   "generic_reason": "degree 3033 above the 99% of protein nodes (1026)",
+   "search_terms": [
+    "TUBB",
+    "Tubulin beta chain"
+   ],
+   "literature": null
+  },
+  "uniprot.Q9H4B7": {
+   "id": "uniprot.Q9H4B7",
+   "name": "TUBB1",
+   "type": "protein",
+   "type_label": "Protein",
+   "resolution": {
+    "input": "uniprot.Q9H4B7",
+    "id": "uniprot.Q9H4B7",
+    "method": "exact",
+    "expected_type": null,
+    "candidates": [],
+    "note": ""
+   },
+   "kg_found": true,
+   "kg_description": "Tubulin is the major constituent of microtubules, a cylinder consisting of laterally associated linear protofilaments composed of alpha- and beta-tubulin heterodimers. Microtubules grow by the addition of GTP-tubulin dimers to the microtubule end, where a stabilizing cap forms. Below the cap, tubulin dimers are in GDP-bound state, owing to GTPase activity of alpha-tubulin.",
+   "kg_description_source": "UniProtKB (via NeDRex)",
+   "symbol": "TUBB1",
+   "gene_full_name": "",
+   "synonyms": [
+    "Tubulin beta-1 chain"
+   ],
+   "xrefs": [
+    "uniprot.Q9H4B7",
+    "ensembl.ENSP00000217133.1"
+   ],
+   "degree": 812,
+   "external": {
+    "source": "UniProtKB",
+    "name": "Tubulin beta-1 chain",
+    "gene": "TUBB1",
+    "text": "Tubulin is the major constituent of microtubules, a cylinder consisting of laterally associated linear protofilaments composed of alpha- and beta-tubulin heterodimers. Microtubules grow by the addition of GTP-tubulin dimers to the microtubule end, where a stabilizing cap forms. Below the cap, tubulin dimers are in GDP-bound state, owing to GTPase activity of alpha-tubulin",
+    "url": "https://www.uniprot.org/uniprotkb/Q9H4B7/entry",
+    "last_updated": "2026-11-04",
+    "retrieved": "2026-12-17",
+    "found_by": "identifier"
+   },
+   "external_checked": true,
+   "hub_threshold": 1026,
+   "is_generic": false,
+   "generic_reason": "",
+   "search_terms": [
+    "TUBB1",
+    "Tubulin beta-1 chain"
+   ],
+   "literature": {
+    "query": "(\"TUBB1\"[tiab] OR \"Tubulin beta-1 chain\"[tiab]) AND ((\"Colchicine\"[tiab]) OR (\"atherosclerosis\"[tiab] OR \"atherosclerosis of artery\"[tiab]))",
+    "kind": "node",
+    "priority": 5,
+    "retrieved": "2026-12-17",
+    "max_date": "2026/12/01",
+    "total_hits": 3,
+    "pmids": [
+     "37238704",
+     "35712668",
+     "33161498"
+    ],
+    "category": "general_context",
+    "supporting_pmids": [],
+    "contradicting_pmids": [],
+    "sentence_level_pmids": [],
+    "status": "ok"
+   }
+  },
+  "go.0070527": {
+   "id": "go.0070527",
+   "name": "platelet aggregation",
+   "type": "go",
+   "type_label": "GO term",
+   "resolution": {
+    "input": "go.0070527",
+    "id": "go.0070527",
+    "method": "exact",
+    "expected_type": null,
+    "candidates": [],
+    "note": ""
+   },
+   "kg_found": true,
+   "kg_description": "The adhesion of one platelet to one or more other platelets via adhesion molecules.",
+   "kg_description_source": "Gene Ontology (via NeDRex)",
+   "symbol": "",
+   "gene_full_name": "",
+   "synonyms": [
+    "blood platelet aggregation"
+   ],
+   "xrefs": [
+    "go.0070527"
+   ],
+   "degree": 52,
+   "external": {
+    "source": "EBI OLS (GO)",
+    "name": "platelet aggregation",
+    "gene": "",
+    "text": "The adhesion of one platelet to one or more other platelets via adhesion molecules.",
+    "url": "https://www.ebi.ac.uk/ols4/ontologies/go/classes?obo_id=GO:0070527",
+    "last_updated": "",
+    "retrieved": "2026-12-17",
+    "found_by": "identifier"
+   },
+   "external_checked": true,
+   "hub_threshold": 129,
+   "is_generic": false,
+   "generic_reason": "",
+   "search_terms": [
+    "platelet aggregation",
+    "blood platelet aggregation"
+   ],
+   "literature": {
+    "query": "(\"platelet aggregation\"[tiab] OR \"blood platelet aggregation\"[tiab]) AND ((\"Colchicine\"[tiab]) OR (\"atherosclerosis\"[tiab] OR \"atherosclerosis of artery\"[tiab]))",
+    "kind": "node",
+    "priority": 5,
+    "retrieved": "2026-12-17",
+    "max_date": "2026/12/01",
+    "total_hits": 1432,
+    "pmids": [
+     "30142970",
+     "29119920",
+     "19942084",
+     "36012202",
+     "38304233"
+    ],
+    "category": "general_context",
+    "supporting_pmids": [],
+    "contradicting_pmids": [],
+    "sentence_level_pmids": [],
+    "status": "ok"
+   }
+  },
+  "uniprot.P68371": {
+   "id": "uniprot.P68371",
+   "name": "TUBB4B",
+   "type": "protein",
+   "type_label": "Protein",
+   "resolution": {
+    "input": "uniprot.P68371",
+    "id": "uniprot.P68371",
+    "method": "exact",
+    "expected_type": null,
+    "candidates": [],
+    "note": ""
+   },
+   "kg_found": true,
+   "kg_description": "Tubulin is the major constituent of microtubules, a cylinder consisting of laterally associated linear protofilaments composed of alpha- and beta-tubulin heterodimers. Microtubules grow by the addition of GTP-tubulin dimers to the microtubule end, where a stabilizing cap forms. Below the cap, tubulin dimers are in GDP-bound state, owing to GTPase activity of alpha-tubulin.",
+   "kg_description_source": "UniProtKB (via NeDRex)",
+   "symbol": "TUBB4B",
+   "gene_full_name": "",
+   "synonyms": [
+    "Tubulin beta-2 chain",
+    "Tubulin beta-4B chain",
+    "Tubulin beta-2C chain"
+   ],
+   "xrefs": [
+    "uniprot.P68371",
+    "ensembl.ENSP00000341289.4"
+   ],
+   "degree": 2077,
+   "external": {
+    "source": "UniProtKB",
+    "name": "Tubulin beta-4B chain",
+    "gene": "TUBB4B",
+    "text": "Tubulin is the major constituent of microtubules, a cylinder consisting of laterally associated linear protofilaments composed of alpha- and beta-tubulin heterodimers. Microtubules grow by the addition of GTP-tubulin dimers to the microtubule end, where a stabilizing cap forms. Below the cap, tubulin dimers are in GDP-bound state, owing to GTPase activity of alpha-tubulin",
+    "url": "https://www.uniprot.org/uniprotkb/P68371/entry",
+    "last_updated": "2026-11-04",
+    "retrieved": "2026-12-17",
+    "found_by": "identifier"
+   },
+   "external_checked": true,
+   "hub_threshold": 1026,
+   "is_generic": true,
+   "generic_reason": "degree 2077 above the 99% of protein nodes (1026)",
+   "search_terms": [
+    "TUBB4B",
+    "Tubulin beta-4B chain",
+    "Tubulin beta-2 chain"
+   ],
+   "literature": null
+  },
+  "uniprot.P37231": {
+   "id": "uniprot.P37231",
+   "name": "PPARG",
+   "type": "protein",
+   "type_label": "Protein",
+   "resolution": {
+    "input": "uniprot.P37231",
+    "id": "uniprot.P37231",
+    "method": "exact",
+    "expected_type": null,
+    "candidates": [],
+    "note": ""
+   },
+   "kg_found": true,
+   "kg_description": "Nuclear receptor that binds peroxisome proliferators such as hypolipidemic drugs and fatty acids. Once activated by a ligand, the nuclear receptor binds to DNA specific PPAR response elements (PPRE) and modulates the transcription of its target genes, such as acyl-CoA oxidase. It therefore controls the peroxisomal beta-oxidation pathway of fatty acids. Key regulator of adipocyte differentiation and glucose homeostasis. ARF6 acts as a key regulator of the tissue-specific adipocyte P2 (aP2) enhancer. Acts as a critical regulator of gut homeostasis by suppressing NF-kappa-B-mediated pro-inflammatory responses. Plays a role in the regulation of cardiovascular circadian rhythms by regulating the transcription of BMAL1 in the blood vessels (By similarity).",
+   "kg_description_source": "UniProtKB (via NeDRex)",
+   "symbol": "PPARG",
+   "gene_full_name": "",
+   "synonyms": [
+    "Nuclear receptor subfamily 1 group C member 3",
+    "PPAR-gamma",
+    "Peroxisome proliferator-activated receptor gamma"
+   ],
+   "xrefs": [
+    "uniprot.P37231",
+    "ensembl.ENSP00000287820.6"
+   ],
+   "degree": 1699,
+   "external": {
+    "source": "UniProtKB",
+    "name": "Peroxisome proliferator-activated receptor gamma",
+    "gene": "PPARG",
+    "text": "Ligand-activated transcription factor that forms obligate heterodimers with the retinoic acid receptor and acts as a key regulator of biological processes, such as adipocyte differentiation, lipid metabolism, glucose homeostasis and beta-oxidation of fatty acids (PubMed:16150867, PubMed:20829347, PubMed:23525231, PubMed:8702406, PubMed:8706692, PubMed:9065481). Activated by lipid ligands: binds peroxisome proliferators, such as hypolipidemic drugs, and fatty acids, such as prostaglandin J2 metabolites (PubMed:16150867, PubMed:20829347, PubMed:23525231, PubMed:8702406, PubMed:8706692, PubMed:9065481). Ligand-binding results in a conformational change in the receptor, promoting dissociation of repressors and recruitment of coactivators, and subsequent activation of target gene expression (PubMed:16150867, PubMed:20829347, PubMed:23525231, PubMed:8702406, PubMed:8706692, PubMed:9065481)...",
+    "url": "https://www.uniprot.org/uniprotkb/P37231/entry",
+    "last_updated": "2026-11-04",
+    "retrieved": "2026-12-17",
+    "found_by": "identifier"
+   },
+   "external_checked": true,
+   "hub_threshold": 1026,
+   "is_generic": true,
+   "generic_reason": "degree 1699 above the 99% of protein nodes (1026)",
+   "search_terms": [
+    "PPARG",
+    "Peroxisome proliferator-activated receptor gamma",
+    "Nuclear receptor subfamily 1 group C member 3"
+   ],
+   "literature": null
+  },
+  "go.0055088": {
+   "id": "go.0055088",
+   "name": "lipid homeostasis",
+   "type": "go",
+   "type_label": "GO term",
+   "resolution": {
+    "input": "go.0055088",
+    "id": "go.0055088",
+    "method": "exact",
+    "expected_type": null,
+    "candidates": [],
+    "note": ""
+   },
+   "kg_found": true,
+   "kg_description": "Any process involved in the maintenance of an internal steady state of lipid within an organism or cell.",
+   "kg_description_source": "Gene Ontology (via NeDRex)",
+   "symbol": "",
+   "gene_full_name": "",
+   "synonyms": [],
+   "xrefs": [
+    "go.0055088"
+   ],
+   "degree": 63,
+   "external": {
+    "source": "EBI OLS (GO)",
+    "name": "lipid homeostasis",
+    "gene": "",
+    "text": "Any process involved in the maintenance of an internal steady state of lipid within an organism or cell.",
+    "url": "https://www.ebi.ac.uk/ols4/ontologies/go/classes?obo_id=GO:0055088",
+    "last_updated": "",
+    "retrieved": "2026-12-17",
+    "found_by": "identifier"
+   },
+   "external_checked": true,
+   "hub_threshold": 129,
+   "is_generic": false,
+   "generic_reason": "",
+   "search_terms": [
+    "lipid homeostasis"
+   ],
+   "literature": {
+    "query": "(\"lipid homeostasis\"[tiab]) AND ((\"Colchicine\"[tiab]) OR (\"atherosclerosis\"[tiab] OR \"atherosclerosis of artery\"[tiab]))",
+    "kind": "node",
+    "priority": 5,
+    "retrieved": "2026-12-17",
+    "max_date": "2026/12/01",
+    "total_hits": 461,
+    "pmids": [
+     "36509857",
+     "30379616",
+     "34450194",
+     "33590792",
+     "36050503"
+    ],
+    "category": "general_context",
+    "supporting_pmids": [],
+    "contradicting_pmids": [],
+    "sentence_level_pmids": [],
+    "status": "ok"
+   }
+  }
+ },
+ "articles": [
+  {
+   "pmid": "31733140",
+   "title": "Efficacy and Safety of Low-Dose Colchicine after Myocardial Infarction.",
+   "journal": "The New England journal of medicine",
+   "year": "2019",
+   "doi": "10.1056/NEJMoa1912388",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31733140/",
+   "publication_types": [
+    "Journal Article",
+    "Multicenter Study",
+    "Randomized Controlled Trial",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "study_type": "clinical trial",
+   "mentions_safety_concern": true,
+   "mentions_disease": true,
+   "links": [
+    {
+     "segment": [
+      "drugbank.DB01394",
+      "mondo.0005311"
+     ],
+     "kind": "pair",
+     "category": "direct",
+     "cooccurrence": "abstract",
+     "contradicting": false,
+     "key_sentences": [],
+     "negated_sentences": []
+    }
+   ],
+   "category": "direct",
+   "category_label": "Direct drug-disease evidence",
+   "safety_only": false,
+   "contradicting": false
+  },
+  {
+   "pmid": "34965168",
+   "title": "Colchicine in Cardiovascular Disease: In-Depth Review.",
+   "journal": "Circulation",
+   "year": "2022",
+   "doi": "10.1161/CIRCULATIONAHA.121.056171",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34965168/",
+   "publication_types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't",
+    "Review"
+   ],
+   "study_type": "review",
+   "mentions_safety_concern": false,
+   "mentions_disease": true,
+   "links": [
+    {
+     "segment": [
+      "drugbank.DB01394",
+      "mondo.0005311"
+     ],
+     "kind": "pair",
+     "category": "direct",
+     "cooccurrence": "abstract",
+     "contradicting": false,
+     "key_sentences": [],
+     "negated_sentences": []
+    }
+   ],
+   "category": "direct",
+   "category_label": "Direct drug-disease evidence",
+   "safety_only": false,
+   "contradicting": false
+  },
+  {
+   "pmid": "38242225",
+   "title": "Hegemony of inflammation in atherosclerosis and coronary artery disease.",
+   "journal": "European journal of pharmacology",
+   "year": "2024",
+   "doi": "10.1016/j.ejphar.2024.176338",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38242225/",
+   "publication_types": [
+    "Journal Article",
+    "Review"
+   ],
+   "study_type": "review",
+   "mentions_safety_concern": false,
+   "mentions_disease": true,
+   "links": [
+    {
+     "segment": [
+      "drugbank.DB01394",
+      "mondo.0005311"
+     ],
+     "kind": "pair",
+     "category": "direct",
+     "cooccurrence": "abstract",
+     "contradicting": false,
+     "key_sentences": [],
+     "negated_sentences": []
+    }
+   ],
+   "category": "direct",
+   "category_label": "Direct drug-disease evidence",
+   "safety_only": false,
+   "contradicting": false
+  },
+  {
+   "pmid": "38909884",
+   "title": "Challenges and advances in the management of inflammation in atherosclerosis.",
+   "journal": "Journal of advanced research",
+   "year": "2025",
+   "doi": "10.1016/j.jare.2024.06.016",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38909884/",
+   "publication_types": [
+    "Journal Article",
+    "Review",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "study_type": "review",
+   "mentions_safety_concern": false,
+   "mentions_disease": true,
+   "links": [
+    {
+     "segment": [
+      "drugbank.DB01394",
+      "mondo.0005311"
+     ],
+     "kind": "pair",
+     "category": "direct",
+     "cooccurrence": "abstract",
+     "contradicting": false,
+     "key_sentences": [],
+     "negated_sentences": []
+    }
+   ],
+   "category": "direct",
+   "category_label": "Direct drug-disease evidence",
+   "safety_only": false,
+   "contradicting": false
+  },
+  {
+   "pmid": "19388931",
+   "title": "Genotype-phenotype relationship for six common polymorphisms in genes affecting platelet function from 286 healthy subjects and 160 patients with mucocutaneous bleeding of unknown cause.",
+   "journal": "British journal of haematology",
+   "year": "2009",
+   "doi": "10.1111/j.1365-2141.2009.07713.x",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19388931/",
+   "publication_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "study_type": "not determined (review manually)",
+   "mentions_safety_concern": false,
+   "mentions_disease": false,
+   "links": [
+    {
+     "segment": [
+      "go.0070527",
+      "uniprot.Q9H4B7"
+     ],
+     "kind": "segment",
+     "category": "route_specific",
+     "cooccurrence": "abstract",
+     "contradicting": false,
+     "key_sentences": [],
+     "negated_sentences": []
+    }
+   ],
+   "category": "route_specific",
+   "category_label": "Route-specific mechanistic support",
+   "safety_only": false,
+   "contradicting": false
+  },
+  {
+   "pmid": "19942084",
+   "title": "Inflammation in atherosclerosis: from pathophysiology to practice.",
+   "journal": "Journal of the American College of Cardiology",
+   "year": "2009",
+   "doi": "10.1016/j.jacc.2009.09.009",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19942084/",
+   "publication_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Review"
+   ],
+   "study_type": "review",
+   "mentions_safety_concern": false,
+   "mentions_disease": true,
+   "links": [
+    {
+     "segment": [
+      "go.0070527",
+      "mondo.0005311"
+     ],
+     "kind": "segment",
+     "category": "route_specific",
+     "cooccurrence": "abstract",
+     "contradicting": false,
+     "key_sentences": [],
+     "negated_sentences": []
+    },
+    {
+     "segment": [
+      "go.0070527"
+     ],
+     "kind": "node",
+     "category": "general_context",
+     "cooccurrence": "abstract",
+     "contradicting": false,
+     "key_sentences": [],
+     "negated_sentences": []
+    }
+   ],
+   "category": "route_specific",
+   "category_label": "Route-specific mechanistic support",
+   "safety_only": false,
+   "contradicting": false
+  },
+  {
+   "pmid": "27291889",
+   "title": "Congenital macrothrombocytopenia is a heterogeneous disorder in India.",
+   "journal": "Haemophilia : the official journal of the World Federation of Hemophilia",
+   "year": "2016",
+   "doi": "10.1111/hae.12917",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27291889/",
+   "publication_types": [
+    "Journal Article"
+   ],
+   "study_type": "not determined (review manually)",
+   "mentions_safety_concern": false,
+   "mentions_disease": false,
+   "links": [
+    {
+     "segment": [
+      "go.0070527",
+      "uniprot.Q9H4B7"
+     ],
+     "kind": "segment",
+     "category": "route_specific",
+     "cooccurrence": "sentence",
+     "contradicting": false,
+     "key_sentences": [
+      "Agonist induced platelet aggregation and platelet GP1b/IX/V receptor expression were investigated to assess GP1b/IX/V receptor expression and the GP1BA, GP1BB, GP9, ABCG5, ABCG8, TUBB1 and MYH9 genes were analysed to identify candidate gene defects."
+     ],
+     "negated_sentences": []
+    }
+   ],
+   "category": "route_specific",
+   "category_label": "Route-specific mechanistic support",
+   "safety_only": false,
+   "contradicting": false
+  },
+  {
+   "pmid": "29119920",
+   "title": "Polyphenols: Inflammation.",
+   "journal": "Current pharmaceutical design",
+   "year": "2018",
+   "doi": "10.2174/1381612823666171109104141",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29119920/",
+   "publication_types": [
+    "Journal Article",
+    "Review"
+   ],
+   "study_type": "review",
+   "mentions_safety_concern": false,
+   "mentions_disease": true,
+   "links": [
+    {
+     "segment": [
+      "go.0070527",
+      "mondo.0005311"
+     ],
+     "kind": "segment",
+     "category": "route_specific",
+     "cooccurrence": "sentence",
+     "contradicting": false,
+     "key_sentences": [
+      "Dietary polyphenols in cacao products have been shown to reduce hypertension, reduce platelet aggregation, improve serum lipids, and lower the incidence of atherosclerosis in animal studies and clinical trials."
+     ],
+     "negated_sentences": []
+    },
+    {
+     "segment": [
+      "go.0070527"
+     ],
+     "kind": "node",
+     "category": "general_context",
+     "cooccurrence": "sentence",
+     "contradicting": false,
+     "key_sentences": [
+      "Dietary polyphenols in cacao products have been shown to reduce hypertension, reduce platelet aggregation, improve serum lipids, and lower the incidence of atherosclerosis in animal studies and clinical trials."
+     ],
+     "negated_sentences": []
+    }
+   ],
+   "category": "route_specific",
+   "category_label": "Route-specific mechanistic support",
+   "safety_only": false,
+   "contradicting": false
+  },
+  {
+   "pmid": "30142970",
+   "title": "Research Progress on the Relationship between Atherosclerosis and Inflammation.",
+   "journal": "Biomolecules",
+   "year": "2018",
+   "doi": "10.3390/biom8030080",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30142970/",
+   "publication_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Review"
+   ],
+   "study_type": "review",
+   "mentions_safety_concern": false,
+   "mentions_disease": true,
+   "links": [
+    {
+     "segment": [
+      "go.0070527",
+      "mondo.0005311"
+     ],
+     "kind": "segment",
+     "category": "route_specific",
+     "cooccurrence": "sentence",
+     "contradicting": false,
+     "key_sentences": [
+      "Atherosclerosis is a chronic inflammatory disease; unstable atherosclerotic plaque rupture, vascular stenosis, or occlusion caused by platelet aggregation and thrombosis lead to acute cardiovascular disease."
+     ],
+     "negated_sentences": []
+    },
+    {
+     "segment": [
+      "go.0070527"
+     ],
+     "kind": "node",
+     "category": "general_context",
+     "cooccurrence": "sentence",
+     "contradicting": false,
+     "key_sentences": [
+      "Atherosclerosis is a chronic inflammatory disease; unstable atherosclerotic plaque rupture, vascular stenosis, or occlusion caused by platelet aggregation and thrombosis lead to acute cardiovascular disease."
+     ],
+     "negated_sentences": []
+    }
+   ],
+   "category": "route_specific",
+   "category_label": "Route-specific mechanistic support",
+   "safety_only": false,
+   "contradicting": false
+  },
+  {
+   "pmid": "30355249",
+   "title": "Emerging Roles of Vascular Endothelium in Metabolic Homeostasis.",
+   "journal": "Circulation research",
+   "year": "2018",
+   "doi": "10.1161/CIRCRESAHA.118.313237",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30355249/",
+   "publication_types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Review"
+   ],
+   "study_type": "review",
+   "mentions_safety_concern": false,
+   "mentions_disease": true,
+   "links": [
+    {
+     "segment": [
+      "go.0055088",
+      "mondo.0005311"
+     ],
+     "kind": "segment",
+     "category": "route_specific",
+     "cooccurrence": "abstract",
+     "contradicting": false,
+     "key_sentences": [],
+     "negated_sentences": []
+    }
+   ],
+   "category": "route_specific",
+   "category_label": "Route-specific mechanistic support",
+   "safety_only": false,
+   "contradicting": false
+  },
+  {
+   "pmid": "30379616",
+   "title": "Phospholipid Remodeling in Physiology and Disease.",
+   "journal": "Annual review of physiology",
+   "year": "2019",
+   "doi": "10.1146/annurev-physiol-020518-114444",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30379616/",
+   "publication_types": [
+    "Journal Article",
+    "Review"
+   ],
+   "study_type": "review",
+   "mentions_safety_concern": false,
+   "mentions_disease": true,
+   "links": [
+    {
+     "segment": [
+      "go.0055088",
+      "mondo.0005311"
+     ],
+     "kind": "segment",
+     "category": "route_specific",
+     "cooccurrence": "abstract",
+     "contradicting": false,
+     "key_sentences": [],
+     "negated_sentences": []
+    },
+    {
+     "segment": [
+      "go.0055088"
+     ],
+     "kind": "node",
+     "category": "general_context",
+     "cooccurrence": "abstract",
+     "contradicting": false,
+     "key_sentences": [],
+     "negated_sentences": []
+    }
+   ],
+   "category": "route_specific",
+   "category_label": "Route-specific mechanistic support",
+   "safety_only": false,
+   "contradicting": false
+  },
+  {
+   "pmid": "31565851",
+   "title": "A Glanzmann thrombasthenia family associated with a TUBB1-related macrothrombocytopenia.",
+   "journal": "Journal of thrombosis and haemostasis : JTH",
+   "year": "2019",
+   "doi": "10.1111/jth.14622",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31565851/",
+   "publication_types": [
+    "Case Reports",
+    "Journal Article"
+   ],
+   "study_type": "case report",
+   "mentions_safety_concern": false,
+   "mentions_disease": false,
+   "links": [
+    {
+     "segment": [
+      "go.0070527",
+      "uniprot.Q9H4B7"
+     ],
+     "kind": "segment",
+     "category": "route_specific",
+     "cooccurrence": "abstract",
+     "contradicting": false,
+     "key_sentences": [],
+     "negated_sentences": []
+    }
+   ],
+   "category": "route_specific",
+   "category_label": "Route-specific mechanistic support",
+   "safety_only": false,
+   "contradicting": false
+  },
+  {
+   "pmid": "33400601",
+   "title": "Identification of a pathogenic TUBB1 variant in a Chinese family with congenital macrothrombocytopenia through whole genome sequencing.",
+   "journal": "Platelets",
+   "year": "2021",
+   "doi": "10.1080/09537104.2020.1869714",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33400601/",
+   "publication_types": [
+    "Case Reports",
+    "Journal Article"
+   ],
+   "study_type": "case report",
+   "mentions_safety_concern": false,
+   "mentions_disease": false,
+   "links": [
+    {
+     "segment": [
+      "go.0070527",
+      "uniprot.Q9H4B7"
+     ],
+     "kind": "segment",
+     "category": "route_specific",
+     "cooccurrence": "abstract",
+     "contradicting": false,
+     "key_sentences": [],
+     "negated_sentences": []
+    }
+   ],
+   "category": "route_specific",
+   "category_label": "Route-specific mechanistic support",
+   "safety_only": false,
+   "contradicting": false
+  },
+  {
+   "pmid": "33590792",
+   "title": "Identification of novel lipid droplet factors that regulate lipophagy and cholesterol efflux in macrophage foam cells.",
+   "journal": "Autophagy",
+   "year": "2021",
+   "doi": "10.1080/15548627.2021.1886839",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33590792/",
+   "publication_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "study_type": "not determined (review manually)",
+   "mentions_safety_concern": false,
+   "mentions_disease": true,
+   "links": [
+    {
+     "segment": [
+      "go.0055088",
+      "mondo.0005311"
+     ],
+     "kind": "segment",
+     "category": "route_specific",
+     "cooccurrence": "abstract",
+     "contradicting": false,
+     "key_sentences": [],
+     "negated_sentences": []
+    },
+    {
+     "segment": [
+      "go.0055088"
+     ],
+     "kind": "node",
+     "category": "general_context",
+     "cooccurrence": "abstract",
+     "contradicting": false,
+     "key_sentences": [],
+     "negated_sentences": []
+    }
+   ],
+   "category": "route_specific",
+   "category_label": "Route-specific mechanistic support",
+   "safety_only": false,
+   "contradicting": false
+  },
+  {
+   "pmid": "34450194",
+   "title": "PARPs in lipid metabolism and related diseases.",
+   "journal": "Progress in lipid research",
+   "year": "2021",
+   "doi": "10.1016/j.plipres.2021.101117",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34450194/",
+   "publication_types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't",
+    "Review"
+   ],
+   "study_type": "review",
+   "mentions_safety_concern": false,
+   "mentions_disease": true,
+   "links": [
+    {
+     "segment": [
+      "go.0055088",
+      "mondo.0005311"
+     ],
+     "kind": "segment",
+     "category": "route_specific",
+     "cooccurrence": "abstract",
+     "contradicting": false,
+     "key_sentences": [],
+     "negated_sentences": []
+    },
+    {
+     "segment": [
+      "go.0055088"
+     ],
+     "kind": "node",
+     "category": "general_context",
+     "cooccurrence": "abstract",
+     "contradicting": false,
+     "key_sentences": [],
+     "negated_sentences": []
+    }
+   ],
+   "category": "route_specific",
+   "category_label": "Route-specific mechanistic support",
+   "safety_only": false,
+   "contradicting": false
+  },
+  {
+   "pmid": "36012202",
+   "title": "New Progress in Early Diagnosis of Atherosclerosis.",
+   "journal": "International journal of molecular sciences",
+   "year": "2022",
+   "doi": "10.3390/ijms23168939",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36012202/",
+   "publication_types": [
+    "Journal Article",
+    "Review"
+   ],
+   "study_type": "review",
+   "mentions_safety_concern": false,
+   "mentions_disease": true,
+   "links": [
+    {
+     "segment": [
+      "go.0070527",
+      "mondo.0005311"
+     ],
+     "kind": "segment",
+     "category": "route_specific",
+     "cooccurrence": "sentence",
+     "contradicting": false,
+     "key_sentences": [
+      "The biological cause underpinning cardiovascular disease is coronary atherosclerosis, and acute cardiovascular events can develop due to thrombosis, platelet aggregation, and unstable atherosclerotic plaque rupture."
+     ],
+     "negated_sentences": []
+    },
+    {
+     "segment": [
+      "go.0070527"
+     ],
+     "kind": "node",
+     "category": "general_context",
+     "cooccurrence": "sentence",
+     "contradicting": false,
+     "key_sentences": [
+      "The biological cause underpinning cardiovascular disease is coronary atherosclerosis, and acute cardiovascular events can develop due to thrombosis, platelet aggregation, and unstable atherosclerotic plaque rupture."
+     ],
+     "negated_sentences": []
+    }
+   ],
+   "category": "route_specific",
+   "category_label": "Route-specific mechanistic support",
+   "safety_only": false,
+   "contradicting": false
+  },
+  {
+   "pmid": "36509857",
+   "title": "Beyond the pancreas: contrasting cardiometabolic actions of GIP and GLP1.",
+   "journal": "Nature reviews. Endocrinology",
+   "year": "2023",
+   "doi": "10.1038/s41574-022-00783-3",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36509857/",
+   "publication_types": [
+    "Journal Article",
+    "Review",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "study_type": "review",
+   "mentions_safety_concern": false,
+   "mentions_disease": true,
+   "links": [
+    {
+     "segment": [
+      "go.0055088",
+      "mondo.0005311"
+     ],
+     "kind": "segment",
+     "category": "route_specific",
+     "cooccurrence": "abstract",
+     "contradicting": false,
+     "key_sentences": [],
+     "negated_sentences": []
+    },
+    {
+     "segment": [
+      "go.0055088"
+     ],
+     "kind": "node",
+     "category": "general_context",
+     "cooccurrence": "abstract",
+     "contradicting": false,
+     "key_sentences": [],
+     "negated_sentences": []
+    }
+   ],
+   "category": "route_specific",
+   "category_label": "Route-specific mechanistic support",
+   "safety_only": false,
+   "contradicting": false
+  },
+  {
+   "pmid": "38860162",
+   "title": "Clinical and Molecular Characteristics of Megakaryocytes in Myelodysplastic Syndrome.",
+   "journal": "Global medical genetics",
+   "year": "2024",
+   "doi": "10.1055/s-0044-1787752",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38860162/",
+   "publication_types": [
+    "Journal Article"
+   ],
+   "study_type": "not determined (review manually)",
+   "mentions_safety_concern": false,
+   "mentions_disease": false,
+   "links": [
+    {
+     "segment": [
+      "go.0070527",
+      "uniprot.Q9H4B7"
+     ],
+     "kind": "segment",
+     "category": "route_specific",
+     "cooccurrence": "abstract",
+     "contradicting": false,
+     "key_sentences": [],
+     "negated_sentences": []
+    }
+   ],
+   "category": "route_specific",
+   "category_label": "Route-specific mechanistic support",
+   "safety_only": false,
+   "contradicting": false
+  },
+  {
+   "pmid": "20586571",
+   "title": "Colchicine poisoning: the dark side of an ancient drug.",
+   "journal": "Clinical toxicology (Philadelphia, Pa.)",
+   "year": "2010",
+   "doi": "10.3109/15563650.2010.495348",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20586571/",
+   "publication_types": [
+    "Journal Article",
+    "Systematic Review"
+   ],
+   "study_type": "systematic review / meta-analysis",
+   "mentions_safety_concern": true,
+   "mentions_disease": false,
+   "links": [
+    {
+     "segment": [
+      "drugbank.DB01394"
+     ],
+     "kind": "safety",
+     "category": "general_context",
+     "cooccurrence": "sentence",
+     "contradicting": false,
+     "key_sentences": [
+      "Although colchicine poisoning is sometimes intentional, unintentional toxicity is common and often associated with a poor outcome.",
+      "The search strategy included \"colchicine\" and \"poisoning\" or \"overdose\" or \"toxicity\" or \"intoxication.\" Colchicine is readily absorbed after oral administration, but undergoes extensive first-pass metabolism."
+     ],
+     "negated_sentences": []
+    }
+   ],
+   "category": "general_context",
+   "category_label": "General biomedical context",
+   "safety_only": true,
+   "contradicting": false
+  },
+  {
+   "pmid": "29359661",
+   "title": "Colchicine Pharmacokinetics and Mechanism of Action.",
+   "journal": "Current pharmaceutical design",
+   "year": "2018",
+   "doi": "10.2174/1381612824666180123110042",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29359661/",
+   "publication_types": [
+    "Journal Article",
+    "Review"
+   ],
+   "study_type": "review",
+   "mentions_safety_concern": true,
+   "mentions_disease": false,
+   "links": [
+    {
+     "segment": [
+      "drugbank.DB01394"
+     ],
+     "kind": "safety",
+     "category": "general_context",
+     "cooccurrence": "abstract",
+     "contradicting": false,
+     "key_sentences": [],
+     "negated_sentences": []
+    }
+   ],
+   "category": "general_context",
+   "category_label": "General biomedical context",
+   "safety_only": true,
+   "contradicting": false
+  },
+  {
+   "pmid": "31794468",
+   "title": "Toxic Myopathies.",
+   "journal": "Continuum (Minneapolis, Minn.)",
+   "year": "2019",
+   "doi": "10.1212/CON.0000000000000806",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31794468/",
+   "publication_types": [
+    "Case Reports",
+    "Journal Article",
+    "Review"
+   ],
+   "study_type": "review",
+   "mentions_safety_concern": true,
+   "mentions_disease": false,
+   "links": [
+    {
+     "segment": [
+      "drugbank.DB01394"
+     ],
+     "kind": "safety",
+     "category": "general_context",
+     "cooccurrence": "abstract",
+     "contradicting": false,
+     "key_sentences": [],
+     "negated_sentences": []
+    }
+   ],
+   "category": "general_context",
+   "category_label": "General biomedical context",
+   "safety_only": true,
+   "contradicting": false
+  },
+  {
+   "pmid": "33161498",
+   "title": "Analysis of polymorphisms in the colchicine binding site of tubulin in colchicine-resistant familial Mediterranean fever patients.",
+   "journal": "Molecular biology reports",
+   "year": "2020",
+   "doi": "10.1007/s11033-020-05957-8",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33161498/",
+   "publication_types": [
+    "Journal Article"
+   ],
+   "study_type": "not determined (review manually)",
+   "mentions_safety_concern": false,
+   "mentions_disease": false,
+   "links": [
+    {
+     "segment": [
+      "uniprot.Q9H4B7"
+     ],
+     "kind": "node",
+     "category": "general_context",
+     "cooccurrence": "sentence",
+     "contradicting": false,
+     "key_sentences": [
+      "In this study, polymorphisms in the colchicine-binding site of the TUBB1 gene, which encodes a tubulin isoform specific to leukocytes, were investigated in patients with colchicine-resistant disease.",
+      "DNA was extracted for analysis of TUBB1, and the colchicine binding site was sequenced."
+     ],
+     "negated_sentences": []
+    }
+   ],
+   "category": "general_context",
+   "category_label": "General biomedical context",
+   "safety_only": false,
+   "contradicting": false
+  },
+  {
+   "pmid": "35712668",
+   "title": "Interaction of Colchicine-Site Ligands With the Blood Cell-Specific Isotype of β-Tubulin-Notable Affinity for Benzimidazoles.",
+   "journal": "Frontiers in cell and developmental biology",
+   "year": "2022",
+   "doi": "10.3389/fcell.2022.884287",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35712668/",
+   "publication_types": [
+    "Journal Article"
+   ],
+   "study_type": "not determined (review manually)",
+   "mentions_safety_concern": false,
+   "mentions_disease": false,
+   "links": [
+    {
+     "segment": [
+      "uniprot.Q9H4B7"
+     ],
+     "kind": "node",
+     "category": "general_context",
+     "cooccurrence": "abstract",
+     "contradicting": false,
+     "key_sentences": [],
+     "negated_sentences": []
+    }
+   ],
+   "category": "general_context",
+   "category_label": "General biomedical context",
+   "safety_only": false,
+   "contradicting": false
+  },
+  {
+   "pmid": "36050503",
+   "title": "Orosomucoid 2 maintains hepatic lipid homeostasis through suppression of de novo lipogenesis.",
+   "journal": "Nature metabolism",
+   "year": "2022",
+   "doi": "10.1038/s42255-022-00627-4",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36050503/",
+   "publication_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "study_type": "preclinical study",
+   "mentions_safety_concern": true,
+   "mentions_disease": true,
+   "links": [
+    {
+     "segment": [
+      "go.0055088"
+     ],
+     "kind": "node",
+     "category": "general_context",
+     "cooccurrence": "abstract",
+     "contradicting": false,
+     "key_sentences": [],
+     "negated_sentences": []
+    }
+   ],
+   "category": "general_context",
+   "category_label": "General biomedical context",
+   "safety_only": false,
+   "contradicting": false
+  },
+  {
+   "pmid": "37238704",
+   "title": "Structural Changes, Biological Consequences, and Repurposing of Colchicine Site Ligands.",
+   "journal": "Biomolecules",
+   "year": "2023",
+   "doi": "10.3390/biom13050834",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37238704/",
+   "publication_types": [
+    "Journal Article",
+    "Research Support, N.I.H., Intramural"
+   ],
+   "study_type": "not determined (review manually)",
+   "mentions_safety_concern": false,
+   "mentions_disease": false,
+   "links": [
+    {
+     "segment": [
+      "uniprot.Q9H4B7"
+     ],
+     "kind": "node",
+     "category": "general_context",
+     "cooccurrence": "sentence",
+     "contradicting": false,
+     "key_sentences": [
+      "We also comment on the structural data that aim to explain the experimental differences observed in colchicine binding to the CBS of β-tubulin class VI (TUBB1) compared to other isotypes."
+     ],
+     "negated_sentences": []
+    }
+   ],
+   "category": "general_context",
+   "category_label": "General biomedical context",
+   "safety_only": false,
+   "contradicting": false
+  },
+  {
+   "pmid": "2070426",
+   "title": "Drug-induced myopathies.",
+   "journal": "Bailliere's clinical rheumatology",
+   "year": "1991",
+   "doi": "10.1016/s0950-3579(05)80294-8",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/2070426/",
+   "publication_types": [
+    "Journal Article",
+    "Review"
+   ],
+   "study_type": "review",
+   "mentions_safety_concern": false,
+   "mentions_disease": false,
+   "links": [
+    {
+     "segment": [
+      "drugbank.DB01394"
+     ],
+     "kind": "safety",
+     "category": "weak",
+     "cooccurrence": null,
+     "contradicting": false,
+     "key_sentences": [],
+     "negated_sentences": []
+    }
+   ],
+   "category": "weak",
+   "category_label": "Weak or tangential evidence",
+   "safety_only": true,
+   "contradicting": false
+  },
+  {
+   "pmid": "30224079",
+   "title": "Neutrophilic urticarial dermatosis: A review.",
+   "journal": "Annales de dermatologie et de venereologie",
+   "year": "2018",
+   "doi": "10.1016/j.annder.2018.06.010",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30224079/",
+   "publication_types": [
+    "Journal Article",
+    "Review"
+   ],
+   "study_type": "review",
+   "mentions_safety_concern": false,
+   "mentions_disease": false,
+   "links": [
+    {
+     "segment": [
+      "drugbank.DB01394"
+     ],
+     "kind": "safety",
+     "category": "weak",
+     "cooccurrence": null,
+     "contradicting": false,
+     "key_sentences": [],
+     "negated_sentences": []
+    }
+   ],
+   "category": "weak",
+   "category_label": "Weak or tangential evidence",
+   "safety_only": true,
+   "contradicting": false
+  },
+  {
+   "pmid": "37471501",
+   "title": "2023 AHA/ACC/ACCP/ASPC/NLA/PCNA Guideline for the Management of Patients With Chronic Coronary Disease: A Report of the American Heart Association/American College of Cardiology Joint Committee on Clinical Practice Guidelines.",
+   "journal": "Circulation",
+   "year": "2023",
+   "doi": "10.1161/CIR.0000000000001168",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37471501/",
+   "publication_types": [
+    "Journal Article",
+    "Practice Guideline"
+   ],
+   "study_type": "not determined (review manually)",
+   "mentions_safety_concern": false,
+   "mentions_disease": false,
+   "links": [
+    {
+     "segment": [
+      "drugbank.DB01394",
+      "mondo.0005311"
+     ],
+     "kind": "pair",
+     "category": "weak",
+     "cooccurrence": null,
+     "contradicting": false,
+     "key_sentences": [],
+     "negated_sentences": []
+    }
+   ],
+   "category": "weak",
+   "category_label": "Weak or tangential evidence",
+   "safety_only": false,
+   "contradicting": false
+  },
+  {
+   "pmid": "38304233",
+   "title": "SIRT1 and thrombosis.",
+   "journal": "Frontiers in molecular biosciences",
+   "year": "2023",
+   "doi": "10.3389/fmolb.2023.1325002",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38304233/",
+   "publication_types": [
+    "Journal Article",
+    "Review"
+   ],
+   "study_type": "review",
+   "mentions_safety_concern": false,
+   "mentions_disease": false,
+   "links": [
+    {
+     "segment": [
+      "go.0070527",
+      "mondo.0005311"
+     ],
+     "kind": "segment",
+     "category": "weak",
+     "cooccurrence": null,
+     "contradicting": false,
+     "key_sentences": [],
+     "negated_sentences": []
+    },
+    {
+     "segment": [
+      "go.0070527"
+     ],
+     "kind": "node",
+     "category": "weak",
+     "cooccurrence": null,
+     "contradicting": false,
+     "key_sentences": [],
+     "negated_sentences": []
+    }
+   ],
+   "category": "weak",
+   "category_label": "Weak or tangential evidence",
+   "safety_only": false,
+   "contradicting": false
+  }
+ ],
+ "excluded_articles": [],
+ "search_log": [
+  {
+   "kind": "pair",
+   "query": "(\"Colchicine\"[tiab]) AND (\"atherosclerosis\"[tiab] OR \"atherosclerosis of artery\"[tiab])",
+   "status": "ok",
+   "total_hits": 336,
+   "retrieved": "2026-12-17",
+   "key": [
+    "drugbank.DB01394",
+    "mondo.0005311"
+   ]
+  },
+  {
+   "kind": "safety",
+   "query": "(\"Colchicine\"[tiab]) AND (adverse[tiab] OR toxicity[tiab] OR toxic*[tiab] OR contraindicat*[tiab] OR \"side effect\"[tiab] OR \"side effects\"[tiab] OR \"drug-related side effects and adverse reactions\"[mh])",
+   "status": "ok",
+   "total_hits": 2729,
+   "retrieved": "2026-12-17",
+   "key": [
+    "drugbank.DB01394"
+   ]
+  },
+  {
+   "kind": "segment",
+   "query": "(\"platelet aggregation\"[tiab] OR \"blood platelet aggregation\"[tiab]) AND (\"TUBB1\"[tiab] OR \"Tubulin beta-1 chain\"[tiab])",
+   "status": "ok",
+   "total_hits": 5,
+   "retrieved": "2026-12-17",
+   "key": [
+    "go.0070527",
+    "uniprot.Q9H4B7"
+   ]
+  },
+  {
+   "kind": "segment",
+   "query": "(\"platelet aggregation\"[tiab] OR \"blood platelet aggregation\"[tiab]) AND (\"atherosclerosis\"[tiab] OR \"atherosclerosis of artery\"[tiab])",
+   "status": "ok",
+   "total_hits": 1399,
+   "retrieved": "2026-12-17",
+   "key": [
+    "go.0070527",
+    "mondo.0005311"
+   ]
+  },
+  {
+   "kind": "segment",
+   "query": "(\"lipid homeostasis\"[tiab]) AND (\"atherosclerosis\"[tiab] OR \"atherosclerosis of artery\"[tiab])",
+   "status": "ok",
+   "total_hits": 460,
+   "retrieved": "2026-12-17",
+   "key": [
+    "go.0055088",
+    "mondo.0005311"
+   ]
+  },
+  {
+   "kind": "node",
+   "query": "(\"TUBB1\"[tiab] OR \"Tubulin beta-1 chain\"[tiab]) AND ((\"Colchicine\"[tiab]) OR (\"atherosclerosis\"[tiab] OR \"atherosclerosis of artery\"[tiab]))",
+   "status": "ok",
+   "total_hits": 3,
+   "retrieved": "2026-12-17",
+   "key": [
+    "uniprot.Q9H4B7"
+   ]
+  },
+  {
+   "kind": "node",
+   "query": "(\"platelet aggregation\"[tiab] OR \"blood platelet aggregation\"[tiab]) AND ((\"Colchicine\"[tiab]) OR (\"atherosclerosis\"[tiab] OR \"atherosclerosis of artery\"[tiab]))",
+   "status": "ok",
+   "total_hits": 1432,
+   "retrieved": "2026-12-17",
+   "key": [
+    "go.0070527"
+   ]
+  },
+  {
+   "kind": "node",
+   "query": "(\"lipid homeostasis\"[tiab]) AND ((\"Colchicine\"[tiab]) OR (\"atherosclerosis\"[tiab] OR \"atherosclerosis of artery\"[tiab]))",
+   "status": "ok",
+   "total_hits": 461,
+   "retrieved": "2026-12-17",
+   "key": [
+    "go.0055088"
+   ]
+  }
+ ],
+ "category_labels": {
+  "direct": "Direct drug-disease evidence",
+  "route_specific": "Route-specific mechanistic support",
+  "general_context": "General biomedical context",
+  "weak": "Weak or tangential evidence",
+  "none": "No supporting evidence found"
+ },
+ "safety_warnings": [
+  "3 article(s) describe adverse effects, toxicity or contraindications of Colchicine (PMID:29359661, PMID:31794468, PMID:20586571). Review them before considering this use."
+ ],
+ "warnings": [],
+ "input_report": {
+  "received": 3,
+  "discarded": [],
+  "duplicates": [],
+  "redundant": [],
+  "reversed": [],
+  "with_cycles": [],
+  "format_problems": []
+ },
+ "ranking_policy": "p1 (the path model's first route) is always first. Alternatives are ordered by: share of supported steps, share of steps recorded in G, share of mechanistic steps, fewer safety warnings, smaller share of evidence gaps, share of intermediates with background literature; ties are broken by the path model's own order. Model scores are not used.",
+ "provenance": {
+  "memgraph": "reference knowledge graph (not bundled with this demo)",
+  "evidence_tools": "literature tools (not bundled with this demo)",
+  "pubmed_queries": 8,
+  "pubmed_budget": 24,
+  "pubmed_min_year": null,
+  "pubmed_cutoff_date": "2026/12/01",
+  "query_date": "2026-12-17",
+  "llm": "Qwen/Qwen3-8B (local)",
+  "prompt_version": "v2",
+  "prompt_sha256": "58ae7649a197205bfbe665a14c108e43a9d65d1814b5b55f751fc86baefdc5f8",
+  "seed": 42,
+  "context_chars": 14049,
+  "context_optional_truncated": true,
+  "seconds": 470.73
+ },
+ "timings": {
+  "node_context_s": 10.1,
+  "kg_direct_and_literature_s": 2.98,
+  "stage_d_s": 13.08,
+  "stage_e_s": 457.66,
+  "total_s": 470.73
+ },
+ "narrative": {
+  "generator": "Qwen/Qwen3-8B (local)",
+  "issues": [
+   "Attempt 1: Step 2 cites 27291889, which belong to another step."
+  ],
+  "markdown": "### In brief  \nThe main route suggests Colchicine may reduce atherosclerosis by affecting TUBB and TUBB1, which are involved in platelet aggregation, a process linked to atherosclerosis. Three of four steps are supported by the reference graph and articles, but the link between platelet aggregation and atherosclerosis is general and not directly proven.\n\n### How the drug could act on the disease  \n- Colchicine acts on TUBB (supported by reference graph).  \n- TUBB interacts with TUBB1 (supported by reference graph).  \n- TUBB1 is involved in platelet aggregation (supported by articles [PMID:27291889, PMID:31565851, PMID:33400601]).  \n- Platelet aggregation is linked to atherosclerosis (supported by articles [PMID:29119920, PMID:30142970, PMID:36012202]).\n\n### Other possible routes  \n\"Alternative route 1\" involves TUBB4B instead of TUBB and has similar support. \"Alternative route 2\" includes PPARG and lipid homeostasis, but has less direct evidence than the main route.\n\n### What the literature shows  \nArticles suggest Colchicine may affect platelet function and reduce aggregation, which is tied to atherosclerosis. However, no direct link between Colchicine and atherosclerosis is found in the literature. The strongest support is for the role of TUBB1 in platelet aggregation.\n\n### Safety  \nThree articles describe adverse effects of Colchicine (PMID:29359661, PMID:31794468, PMID:20586571). Always review safety concerns before considering this use.",
+  "attempts": [
+   {
+    "attempt": 1,
+    "accepted": false,
+    "issues": [
+     "Step 2 cites 27291889, which belong to another step."
+    ],
+    "metrics": {
+     "invented_pmids": [],
+     "misattributed_citations": 1,
+     "overclaims": 0,
+     "missing_sections": []
+    },
+    "raw_text": "### In brief  \nThe main route suggests Colchicine may reduce atherosclerosis by affecting TUBB and TUBB1, which are involved in platelet aggregation—a process linked to atherosclerosis. This route has strong support from the reference knowledge graph and some articles, but it relies on a general link between platelet aggregation and atherosclerosis, not a specific mechanism.\n\n### How the drug could act on the disease  \n- Colchicine interacts with TUBB, a protein involved in microtubule structure [PMID:31733140].  \n- TUBB1, a related protein, is connected to platelet aggregation [PMID:27291889].  \n- Platelet aggregation is associated with atherosclerosis through inflammation and clot formation [PMID:30142970, PMID:36012202].  \n\n### Other possible routes  \n\"Alternative route 1\" involves TUBB4B instead of TUBB, with similar support. \"Alternative route 2\" links TUBB to PPARG and lipid homeostasis, but has weaker support due to less direct evidence.\n\n### What the literature shows  \nArticles suggest Colchicine reduces platelet aggregation and inflammation, both linked to atherosclerosis. However, no direct evidence connects Colchicine to atherosclerosis itself. The strongest link is between platelet aggregation and atherosclerosis, but this is not a specific biological mechanism.\n\n### Safety  \nThree articles describe adverse effects of Colchicine, including toxicity and contraindications [PMID:29359661, PMID:31794468, PMID:20586571]. These should be reviewed before considering this use."
+   },
+   {
+    "attempt": 2,
+    "accepted": true,
+    "issues": [],
+    "metrics": {
+     "invented_pmids": [],
+     "misattributed_citations": 0,
+     "overclaims": 0,
+     "missing_sections": []
+    },
+    "raw_text": "### In brief  \nThe main route suggests Colchicine may reduce atherosclerosis by affecting TUBB and TUBB1, which are involved in platelet aggregation, a process linked to atherosclerosis. Three of four steps are supported by the reference graph and articles, but the link between platelet aggregation and atherosclerosis is general and not directly proven.\n\n### How the drug could act on the disease  \n- Colchicine acts on TUBB (supported by reference graph).  \n- TUBB interacts with TUBB1 (supported by reference graph).  \n- TUBB1 is involved in platelet aggregation (supported by articles [PMID:27291889, PMID:31565851, PMID:33400601]).  \n- Platelet aggregation is linked to atherosclerosis (supported by articles [PMID:29119920, PMID:30142970, PMID:36012202]).\n\n### Other possible routes  \n\"Alternative route 1\" involves TUBB4B instead of TUBB and has similar support. \"Alternative route 2\" includes PPARG and lipid homeostasis, but has less direct evidence than the main route.\n\n### What the literature shows  \nArticles suggest Colchicine may affect platelet function and reduce aggregation, which is tied to atherosclerosis. However, no direct link between Colchicine and atherosclerosis is found in the literature. The strongest support is for the role of TUBB1 in platelet aggregation.\n\n### Safety  \nThree articles describe adverse effects of Colchicine (PMID:29359661, PMID:31794468, PMID:20586571). Always review safety concerns before considering this use."
+   }
+  ],
+  "fallback": false
+ },
+ "sections": [
+  "In brief",
+  "How the drug could act on the disease",
+  "Other possible routes",
+  "What the literature shows",
+  "Safety"
+ ],
+ "context_sent_to_llm": "QUESTION\nDrug: Colchicine\nDisease: atherosclerosis\nRelation between this drug and this disease in the reference knowledge graph: none recorded\nDrug-disease literature: Direct drug-disease evidence [PMID:34965168, PMID:38909884, PMID:31733140, PMID:38242225]\n\nROUTE 1 is the main route proposed by the path model. The other ROUTES are listed from the best to the least supported by the evidence below (steps backed by articles, entity descriptions or curated databases, steps recorded in the reference graph, mechanistic versus generic links, fewer safety warnings and gaps).\n\nROUTE 1 (MAIN ROUTE proposed by the path model; shown in the app as \"Main route\"; 4 steps): Colchicine -> TUBB -> TUBB1 -> platelet aggregation -> atherosclerosis\nEvidence summary: 3 of 4 steps supported; 3 recorded in the reference graph; 2 with articles mentioning both ends; 3 mechanistic.\nSteps:\n  1. Colchicine acts on TUBB (Mechanistic interaction). Reference graph: recorded. Supported by: relation recorded in a curated database (reference graph). Status: Supported. The data do not say whether the drug blocks or activates this target. Literature: not searched (generic).\n  2. TUBB interacts with TUBB1 (Mechanistic interaction). Reference graph: recorded. Supported by: relation recorded in a curated database (reference graph). Status: Supported. The two proteins interact, but it is not known which one influences the other. Literature: not searched (generic).\n  3. TUBB1 takes part in platelet aggregation (Functional annotation). Reference graph: recorded. Supported by: articles (both named in the same sentence), relation recorded in a curated database (reference graph). Status: Supported. A biological role of the protein; broad roles say little about a specific mechanism. Literature: Route-specific mechanistic support [PMID:31565851, PMID:33400601, PMID:38860162, PMID:27291889].\n  4. platelet aggregation is linked to atherosclerosis (Non-specific). Reference graph: NOT recorded (no relation between the two entities). Supported by: articles (both named in the same sentence). Status: Weak. A general link added when the model was built; it is not a curated biological relationship. Literature: Route-specific mechanistic support [PMID:30142970, PMID:29119920, PMID:19942084, PMID:36012202].\nLimitations: It is not known whether the drug increases or decreases the activity of TUBB. “platelet aggregation is linked to atherosclerosis” is a loose, general link, not a specific biological mechanism. TUBB is a very general concept linked to many things (degree 3033 above the 99% of protein nodes (1026)), so it says little about a specific mechanism.\nEvidence gaps: The literature was not searched for “Colchicine acts on TUBB” because one of its entities is too general. The literature was not searched for “TUBB interacts with TUBB1” because one of its entities is too general. Step 4 (“platelet aggregation is linked to atherosclerosis”) has no relation at all in the reference knowledge graph.\n\nROUTE 2 (#2 by evidence; shown in the app as \"Alternative route 1\"; 4 steps): Colchicine -> TUBB4B -> TUBB1 -> platelet aggregation -> atherosclerosis\nEvidence summary: 3 of 4 steps supported; 3 recorded in the reference graph; 2 with articles mentioning both ends; 3 mechanistic.\nSteps:\n  1. Colchicine acts on TUBB4B (Mechanistic interaction). Reference graph: recorded. Supported by: relation recorded in a curated database (reference graph). Status: Supported. The data do not say whether the drug blocks or activates this target. Literature: not searched (generic).\n  2. TUBB4B interacts with TUBB1 (Mechanistic interaction). Reference graph: recorded. Supported by: relation recorded in a curated database (reference graph). Status: Supported. The two proteins interact, but it is not known which one influences the other. Literature: not searched (generic).\n  3. TUBB1 takes part in platelet aggregation (Functional annotation). Reference graph: recorded. Supported by: articles (both named in the same sentence), relation recorded in a curated database (reference graph). Status: Supported. A biological role of the protein; broad roles say little about a specific mechanism. Literature: Route-specific mechanistic support [PMID:31565851, PMID:33400601, PMID:38860162, PMID:27291889].\n  4. platelet aggregation is linked to atherosclerosis (Non-specific). Reference graph: NOT recorded (no relation between the two entities). Supported by: articles (both named in the same sentence). Status: Weak. A general link added when the model was built; it is not a curated biological relationship. Literature: Route-specific mechanistic support [PMID:30142970, PMID:29119920, PMID:19942084, PMID:36012202].\nLimitations: It is not known whether the drug increases or decreases the activity of TUBB4B. “platelet aggregation is linked to atherosclerosis” is a loose, general link, not a specific biological mechanism. TUBB4B is a very general concept linked to many things (degree 2077 above the 99% of protein nodes (1026)), so it says little about a specific mechanism.\nEvidence gaps: The literature was not searched for “Colchicine acts on TUBB4B” because one of its entities is too general. The literature was not searched for “TUBB4B interacts with TUBB1” because one of its entities is too general. Step 4 (“platelet aggregation is linked to atherosclerosis”) has no relation at all in the reference knowledge graph.\n\nROUTE 3 (#3 by evidence; shown in the app as \"Alternative route 2\"; 4 steps): Colchicine -> TUBB -> PPARG -> lipid homeostasis -> atherosclerosis\nEvidence summary: 3 of 4 steps supported; 3 recorded in the reference graph; 1 with articles mentioning both ends; 3 mechanistic.\nSteps:\n  1. Colchicine acts on TUBB (Mechanistic interaction). Reference graph: recorded. Supported by: relation recorded in a curated database (reference graph). Status: Supported. The data do not say whether the drug blocks or activates this target. Literature: not searched (generic).\n  2. TUBB interacts with PPARG (Mechanistic interaction). Reference graph: recorded. Supported by: relation recorded in a curated database (reference graph). Status: Supported. The two proteins interact, but it is not known which one influences the other. Literature: not searched (generic).\n  3. PPARG takes part in lipid homeostasis (Functional annotation). Reference graph: recorded. Supported by: relation recorded in a curated database (reference graph). Status: Supported. A biological role of the protein; broad roles say little about a specific mechanism. Literature: not searched (generic).\n  4. lipid homeostasis is linked to atherosclerosis (Non-specific). Reference graph: NOT recorded (no relation between the two entities). Supported by: articles. Status: Weak. A general link added when the model was built; it is not a curated biological relationship. Literature: Route-specific mechanistic support [PMID:36509857, PMID:30379616, PMID:30355249, PMID:34450194].\nLimitations: It is not known whether the drug increases or decreases the activity of TUBB. “lipid homeostasis is linked to atherosclerosis” is a loose, general link, not a specific biological mechanism. TUBB is a very general concept linked to many things (degree 3033 above the 99% of protein nodes (1026)), so it says little about a specific mechanism. PPARG is a very general concept linked to many things (degree 1699 above the 99% of protein nodes (1026)), so it says little about a specific mechanism.\nEvidence gaps: The literature was not searched for “Colchicine acts on TUBB” because one of its entities is too general. The literature was not searched for “TUBB interacts with PPARG” because one of its entities is too general. The literature was not searched for “PPARG takes part in lipid homeostasis” because one of its entities is too general. Step 4 (“lipid homeostasis is linked to atherosclerosis”) has no relation at all in the reference knowledge graph.\n\nGLOBAL SAFETY WARNINGS\n- 3 article(s) describe adverse effects, toxicity or contraindications of Colchicine (PMID:29359661, PMID:31794468, PMID:20586571). Review them before considering this use.\n\nENTITIES OF ROUTE 1\n- TUBB (Protein) [generic entity: low specificity]: Tubulin is the major constituent of microtubules, a cylinder consisting of laterally associated linear protofilaments composed of alpha- and beta-tubulin heterodimers. Microtubules grow by the addition of GTP-tubulin dimers to the microtubule end, where a stabilizing cap forms. Below the cap,... | Current UniProtKB: Tubulin is the major constituent of microtubules, a cylinder consisting of laterally associated linear protofilaments composed of alpha- and beta-tubulin heterodimers. Microtubules grow by the...\n- TUBB1 (Protein): Tubulin is the major constituent of microtubules, a cylinder consisting of laterally associated linear protofilaments composed of alpha- and beta-tubulin heterodimers. Microtubules grow by the addition of GTP-tubulin dimers to the microtubule end, where a stabilizing cap forms. Below the cap,... | Current UniProtKB: Tubulin is the major constituent of microtubules, a cylinder consisting of laterally associated linear protofilaments composed of alpha- and beta-tubulin heterodimers. Microtubules grow by the...\n- platelet aggregation (GO term): The adhesion of one platelet to one or more other platelets via adhesion molecules. | Current EBI OLS (GO): The adhesion of one platelet to one or more other platelets via adhesion molecules.\n\nLITERATURE (the only articles described here; cite only PMIDs that appear in this context)\n[PMID:19388931] Genotype-phenotype relationship for six common polymorphisms in genes affecting platelet function from 286 healthy subjects and 160 patients with mucocutaneous bleeding of unknown... (2009, British journal of haematology; not determined (review manually)). Route-specific mechanistic support.\n[PMID:19942084] Inflammation in atherosclerosis: from pathophysiology to practice. (2009, Journal of the American College of Cardiology; review). Route-specific mechanistic support.\n[PMID:27291889] Congenital macrothrombocytopenia is a heterogeneous disorder in India. (2016, Haemophilia : the official journal of the World Federation...; not determined (review manually)). Route-specific mechanistic support. Key sentence: \"Agonist induced platelet aggregation and platelet GP1b/IX/V receptor expression were investigated to assess GP1b/IX/V receptor expression and the GP1BA, GP1BB, GP9, ABCG5, ABCG8, TUBB1 and MYH9 genes were analysed to identify candidate gene defects.\"\n[PMID:29119920] Polyphenols: Inflammation. (2018, Current pharmaceutical design; review). Route-specific mechanistic support. Key sentence: \"Dietary polyphenols in cacao products have been shown to reduce hypertension, reduce platelet aggregation, improve serum lipids, and lower the incidence of atherosclerosis in animal studies and clinical trials.\"\n[PMID:30142970] Research Progress on the Relationship between Atherosclerosis and Inflammation. (2018, Biomolecules; review). Route-specific mechanistic support. Key sentence: \"Atherosclerosis is a chronic inflammatory disease; unstable atherosclerotic plaque rupture, vascular stenosis, or occlusion caused by platelet aggregation and thrombosis lead to acute cardiovascular disease.\"\n[PMID:30355249] Emerging Roles of Vascular Endothelium in Metabolic Homeostasis. (2018, Circulation research; review). Route-specific mechanistic support.\n[PMID:30379616] Phospholipid Remodeling in Physiology and Disease. (2019, Annual review of physiology; review). Route-specific mechanistic support.\n[PMID:31565851] A Glanzmann thrombasthenia family associated with a TUBB1-related macrothrombocytopenia. (2019, Journal of thrombosis and haemostasis : JTH; case report). Route-specific mechanistic support.\n[PMID:31733140] Efficacy and Safety of Low-Dose Colchicine after Myocardial Infarction. (2019, The New England journal of medicine; clinical trial). Direct drug-disease evidence. Mentions a safety concern.\n[PMID:33400601] Identification of a pathogenic TUBB1 variant in a Chinese family with congenital macrothrombocytopenia through whole genome sequencing. (2021, Platelets; case report). Route-specific mechanistic support.\n[PMID:33590792] Identification of novel lipid droplet factors that regulate lipophagy and cholesterol efflux in macrophage foam cells. (2021, Autophagy; not determined (review manually)). Route-specific mechanistic support.\n[PMID:34450194] PARPs in lipid metabolism and related diseases. (2021, Progress in lipid research; review). Route-specific mechanistic support.\n[PMID:34965168] Colchicine in Cardiovascular Disease: In-Depth Review. (2022, Circulation; review). Direct drug-disease evidence.\n[PMID:36012202] New Progress in Early Diagnosis of Atherosclerosis. (2022, International journal of molecular sciences; review). Route-specific mechanistic support. Key sentence: \"The biological cause underpinning cardiovascular disease is coronary atherosclerosis, and acute cardiovascular events can develop due to thrombosis, platelet aggregation, and unstable atherosclerotic plaque rupture.\"\n[PMID:36509857] Beyond the pancreas: contrasting cardiometabolic actions of GIP and GLP1. (2023, Nature reviews. Endocrinology; review). Route-specific mechanistic support.\n[PMID:38242225] Hegemony of inflammation in atherosclerosis and coronary artery disease. (2024, European journal of pharmacology; review). Direct drug-disease evidence.\n[PMID:38860162] Clinical and Molecular Characteristics of Megakaryocytes in Myelodysplastic Syndrome. (2024, Global medical genetics; not determined (review manually)). Route-specific mechanistic support.\n[PMID:38909884] Challenges and advances in the management of inflammation in atherosclerosis. (2025, Journal of advanced research; review). Direct drug-disease evidence.\n[PMID:36050503] Orosomucoid 2 maintains hepatic lipid homeostasis through suppression of de novo lipogenesis. (2022, Nature metabolism; preclinical study). General biomedical context. Mentions a safety concern.\n",
+ "allowed_pmids": [
+  "19388931",
+  "19942084",
+  "20586571",
+  "27291889",
+  "29119920",
+  "29359661",
+  "30142970",
+  "30355249",
+  "30379616",
+  "31565851",
+  "31733140",
+  "31794468",
+  "33400601",
+  "33590792",
+  "34450194",
+  "34965168",
+  "36012202",
+  "36050503",
+  "36509857",
+  "38242225",
+  "38860162",
+  "38909884"
+ ],
+ "disclaimer": "This is a research tool. It suggests a hypothesis for experts to review; it is not proof that the drug works and not a treatment recommendation.",
+ "generator": {
+  "key": "demo",
+  "label": "Example path model (Bayesian edge costs, Monte Carlo certainty)",
+  "score_label": "certainty",
+  "score_hint": "How consistently the path model picks this route. It does not measure whether the drug works.",
+  "has_edge_scores": true
+ }
+}

@@ -1,0 +1,114 @@
+{
+ "generator": {
+  "key": "demo",
+  "label": "Example path model (Bayesian edge costs, Monte Carlo certainty)",
+  "score_label": "certainty",
+  "score_hint": "How consistently the path model picks this route. It does not measure whether the drug works.",
+  "has_edge_scores": true
+ },
+ "names": {
+  "drugbank.DB01394": "Colchicine",
+  "mondo.0005311": "atherosclerosis",
+  "uniprot.P07437": "TUBB",
+  "uniprot.Q9H4B7": "TUBB1",
+  "go.0070527": "platelet aggregation",
+  "uniprot.P68371": "TUBB4B",
+  "uniprot.P37231": "PPARG",
+  "go.0055088": "lipid homeostasis"
+ },
+ "queries": [
+  {
+   "drug": "drugbank.DB01394",
+   "disease": "mondo.0005311",
+   "paths": [
+    {
+     "nodes": [
+      "drugbank.DB01394",
+      "uniprot.P07437",
+      "uniprot.Q9H4B7",
+      "go.0070527",
+      "mondo.0005311"
+     ],
+     "relations": [
+      "DrugHasTarget",
+      "ProteinInteractsWithProtein",
+      "ProteinHasGOAnnotation",
+      "IsRelatedTo"
+     ],
+     "directions": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "score": 0.815,
+     "score_label": "certainty",
+     "edge_scores": [
+      0.981,
+      0.4517,
+      0.9959,
+      0.9998
+     ]
+    },
+    {
+     "nodes": [
+      "drugbank.DB01394",
+      "uniprot.P68371",
+      "uniprot.Q9H4B7",
+      "go.0070527",
+      "mondo.0005311"
+     ],
+     "relations": [
+      "DrugHasTarget",
+      "ProteinInteractsWithProtein",
+      "ProteinHasGOAnnotation",
+      "IsRelatedTo"
+     ],
+     "directions": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "score": 0.8072,
+     "score_label": "certainty",
+     "edge_scores": [
+      0.9581,
+      0.445,
+      0.9959,
+      0.9998
+     ]
+    },
+    {
+     "nodes": [
+      "drugbank.DB01394",
+      "uniprot.P07437",
+      "uniprot.P37231",
+      "go.0055088",
+      "mondo.0005311"
+     ],
+     "relations": [
+      "DrugHasTarget",
+      "ProteinInteractsWithProtein",
+      "ProteinHasGOAnnotation",
+      "IsRelatedTo"
+     ],
+     "directions": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "score": 0.8074,
+     "score_label": "certainty",
+     "edge_scores": [
+      0.981,
+      0.4355,
+      0.9949,
+      0.9999
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PathEvidence UI</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/vis-network@9.1.9/standalone/umd/vis-network.min.js"></script>
+    <!-- Relative URLs on purpose: the page also works behind a reverse proxy -->
+    <link rel="stylesheet" href="static/css/style.css">
+</head>
+<body>
+<header class="topbar">
+    <div class="brand">PathEvidence</div>
+    <p class="tagline">How could a drug act on a disease? Explore the route and the medical literature behind it.</p>
+</header>
+
+<main class="layout">
+    <!-- ── Sidebar: question, routes, model score, legend ───────────────── -->
+    <aside class="panel sidebar">
+        <form id="queryForm" class="query-form" autocomplete="off">
+            <label for="drug">Drug</label>
+            <input id="drug" list="drugOptions" placeholder="Type a name, e.g. metformin" required>
+            <datalist id="drugOptions"></datalist>
+
+            <label for="disease">Disease</label>
+            <input id="disease" list="diseaseOptions" placeholder="Type a name, e.g. type 2 diabetes" required>
+            <datalist id="diseaseOptions"></datalist>
+
+            <button type="submit" id="findBtn">Find routes</button>
+        </form>
+
+        <div class="error-box" id="errorBox" hidden></div>
+        <ol class="progress" id="pathProgress" hidden></ol>
+
+        <section class="card" id="pathsCard" hidden>
+            <div class="card-title">Possible routes</div>
+            <p class="hint" id="generatorName"></p>
+            <div id="pathList"></div>
+        </section>
+
+        <section class="card" id="certaintyCard" hidden>
+            <div class="card-title" id="scoreTitle">Model certainty for this route</div>
+            <div class="certainty-row">
+                <div class="ring-wrap">
+                    <svg viewBox="0 0 80 80" class="ring">
+                        <circle class="ring-bg" cx="40" cy="40" r="34"/>
+                        <circle class="ring-fill" id="ringFill" cx="40" cy="40" r="34"/>
+                    </svg>
+                    <span id="ringValue">-</span>
+                </div>
+                <p class="hint" id="scoreHint">How consistently the AI model picks this route. It does not measure whether the drug works.</p>
+            </div>
+        </section>
+
+        <section class="card legend" id="legend" hidden>
+            <div class="card-title">How to read the diagram</div>
+            <div class="legend-bar" id="legendBar"><span>Model unsure</span><div class="gradient"></div><span>Model sure</span></div>
+            <p class="hint">Dashed line: step not recorded in the reference knowledge graph. Dashed circle: entity not found in it.</p>
+            <div id="legendNodes" class="legend-nodes"></div>
+        </section>
+    </aside>
+
+    <!-- ── Main area: diagram + explanation ────────────────────────────── -->
+    <section class="content">
+        <div class="panel graph-panel">
+            <div id="network"></div>
+            <div class="empty-state" id="emptyState">
+                <h3>Choose a drug and a disease</h3>
+                <p>You will see the route that links them, step by step. Point at a step to see more, or click a circle to read about it.</p>
+            </div>
+            <div class="graph-caption" id="graphCaption"></div>
+        </div>
+
+        <div class="panel explain-bar" id="explainBar" hidden>
+            <div>
+                <strong>Explain this route</strong>
+                <p class="hint">We search the medical literature and write a plain-language summary. This can take a few minutes.</p>
+            </div>
+            <button id="explainBtn">Explain</button>
+        </div>
+        <ol class="progress panel" id="explainProgress" hidden></ol>
+
+        <div class="panel report" id="report" hidden>
+            <nav class="tabs" id="tabs">
+                <button data-tab="tabOverview" class="active">Overview</button>
+                <button data-tab="tabExplanation">Explanation</button>
+                <button data-tab="tabPaths">Paths &amp; evidence</button>
+                <button data-tab="tabLiterature">Literature</button>
+                <button data-tab="tabTrace">Traceability</button>
+            </nav>
+            <!-- Overview: the three views of the paper figure in one screen -->
+            <div class="tab" id="tabOverview"></div>
+            <div class="tab" id="tabExplanation" hidden></div>
+            <div class="tab" id="tabPaths" hidden></div>
+            <div class="tab" id="tabLiterature" hidden></div>
+            <div class="tab" id="tabTrace" hidden></div>
+        </div>
+    </section>
+</main>
+
+<!-- Hover card. It lives directly in <body>: inside a panel it would be positioned
+     relative to that panel instead of the window and appear far from the mouse. -->
+<div class="tooltip" id="tooltip" hidden></div>
+
+<!-- ── Node details (opens when a node is clicked) ──────────────────────── -->
+<aside class="drawer" id="drawer" hidden>
+    <button class="close" id="drawerClose" aria-label="Close">×</button>
+    <div id="drawerBody"></div>
+</aside>
+
+<script src="static/js/graph.js"></script>
+<script src="static/js/report.js"></script>
+<script src="static/js/app.js"></script>
+</body>
+</html>
